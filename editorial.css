@@ -964,3 +964,5 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 .atlas-layout{display:flex!important;flex-direction:column!important;max-height:none!important}
 
 #atlasMap canvas{filter:invert(90%) hue-rotate(180deg) saturate(.35) brightness(.85)}
+#atlasMap canvas{filter:none!important}
+.photo-map-pin{width:34px!important;height:34px!important}
