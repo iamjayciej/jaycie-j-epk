@@ -962,3 +962,5 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 #venueOverlay{position:relative!important;left:auto!important;transform:none!important;bottom:auto!important;width:100%!important;margin-top:10px}
 
 .atlas-layout{display:flex!important;flex-direction:column!important;max-height:none!important}
+
+#atlasMap canvas{filter:invert(90%) hue-rotate(180deg) saturate(.35) brightness(.85)}
