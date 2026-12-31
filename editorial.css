@@ -1096,8 +1096,8 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 @media(prefers-reduced-motion:reduce){#cover #livingCollage .reel-exposure.reel-forward.visible{animation:none!important}}
 
 /* The artist mark and full-bleed, face-aware reel. */
-#cover .dossier-hero-text .signature-title{position:relative;width:min(100%,490px);height:clamp(82px,13vw,162px);overflow:hidden;line-height:0;isolation:isolate}
-#cover .signature-title img{position:absolute;width:100%;max-width:none;height:auto;left:0;top:50%;transform:translateY(-48%);mix-blend-mode:screen;display:block}
+#cover .dossier-hero-text .signature-title{position:relative;width:min(100%,490px);height:clamp(82px,13vw,162px);overflow:hidden;line-height:0;isolation:auto;mix-blend-mode:screen;background:transparent}
+#cover .signature-title img{position:absolute;width:100%;max-width:none;height:auto;left:0;top:50%;transform:translateY(-48%);mix-blend-mode:normal;display:block}
 #cover .dossier-hero-text{gap:2px}
 #cover #livingCollage .reel-frame-image,#artist #artistCollage .reel-frame-image{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;mask-image:none;display:block}
 #cover #livingCollage .reel-exposure.reel-forward.visible{animation:cover-reel-drift 3.3s ease-out both}
