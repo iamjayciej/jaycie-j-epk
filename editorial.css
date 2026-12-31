@@ -969,3 +969,5 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 #dossierPreview{position:fixed!important;left:4vw;right:4vw;bottom:16px;width:92vw!important;height:80px;z-index:50;box-shadow:0 10px 34px #000c}
 #dossierPreview{bottom:44px}
 .press-card img,.press-grid img{height:220px!important;width:100%!important;object-fit:cover!important}
+#venueOverlay img{height:120px!important;object-fit:cover}
+.vmc-step button{width:44px;height:44px;font-size:22px}
