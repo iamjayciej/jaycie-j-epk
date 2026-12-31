@@ -1035,3 +1035,26 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 #press .press-contact nav{margin-top:5px}
 }
 @media(max-width:360px){#press .press-switch{gap:12px}#press .press-switch button{font-size:9px;letter-spacing:.04em}#press .press-entry{gap:11px}#press .press-entry h3{font-size:21px}}
+
+/* In-feed listening: reserved layout, no floating player or overlays. */
+.dossier-disc{background:none;border:0;padding:0;cursor:pointer}
+.dossier-disc-play{position:absolute;z-index:3;right:5%;bottom:5%;display:grid;place-items:center;width:clamp(24px,3vw,40px);aspect-ratio:1;background:#171518;color:#f2e4c8;border:1px solid #e6cda0;border-radius:50%;font-size:clamp(12px,1.5vw,17px)}
+#dossierListening[hidden]{display:none!important}
+#dossierListening{min-width:0;width:100%;padding-top:7px;border-top:1px solid #b9a078;margin-top:8px}
+.dossier-listen-head{display:flex;align-items:center;justify-content:space-between;color:#b9a078;font:700 10px/1.3 Arial,sans-serif;letter-spacing:.09em;margin-bottom:5px}
+#dossierListenClose{background:transparent;border:0;font-size:22px;padding:0 6px;line-height:1;color:inherit;cursor:pointer}
+#dossierListenEmbed{min-width:0;min-height:80px}
+#dossierListenEmbed iframe{display:block;width:100%;height:80px;border:0;border-radius:6px}
+#dossierListenStatus{font-size:10px;line-height:1.35;color:#b9a078;margin-top:3px}
+#dossierListenStatus:empty{display:none}
+#cover.preview-open{overflow-y:auto}
+#cover.preview-open .dossier-scene{height:auto;min-height:100%}
+#cover.preview-open .dossier-archive{grid-template-rows:auto auto auto}
+#cover.preview-open .dossier-records{grid-template-rows:auto auto auto auto}
+@media(max-width:650px){#cover.preview-open .dossier-scene{display:flex;flex-direction:column}.dossier-disc-play{width:24px}}
+/* Press headlines lead the published imagery, with a consistent baseline. */
+#press .press-entry-copy{height:100%}
+#press .press-link{margin-top:auto}
+#press .press-entry:hover .press-link{text-decoration:underline;text-underline-offset:4px}
+@media(min-width:701px){#press .press-media{justify-content:flex-start;align-items:flex-end}#press .press-video-frame{align-self:flex-end}#press .press-entry{grid-template-rows:clamp(140px,37dvh,320px) auto}#press .press-register{gap:clamp(20px,4vw,54px)}}
+@media(max-width:700px){#press .press-entry-copy{height:auto}#press .press-link{margin-top:0}#press .press-kicker{letter-spacing:.06em}}
