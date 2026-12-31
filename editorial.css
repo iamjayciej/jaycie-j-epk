@@ -967,3 +967,4 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 #atlasMap canvas{filter:none!important}
 .photo-map-pin{width:34px!important;height:34px!important}
 #dossierPreview{position:fixed!important;left:4vw;right:4vw;bottom:16px;width:92vw!important;height:80px;z-index:50;box-shadow:0 10px 34px #000c}
+#dossierPreview{bottom:44px}
