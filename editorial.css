@@ -980,3 +980,58 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 .clipping{transform:none!important}
 .collage{position:static!important;display:grid!important;grid-template-columns:1fr;gap:18px}
 .clipping{position:static!important;width:auto!important;margin:0!important}
+
+/* Press archive — isolated editorial panels. Legacy clipping/collage rules do not apply. */
+#press{padding-block:clamp(14px,2.5vw,34px);overflow-y:auto;overflow-x:hidden}
+#press .spread-heading{margin-bottom:clamp(12px,2vw,22px)}
+#press .press-switch{display:flex;gap:clamp(14px,3vw,35px);align-items:center;flex:0 0 auto;margin:0 0 clamp(12px,2vw,24px)}
+#press .press-switch button{background:transparent;border:0;border-bottom:1px solid #776c68;min-height:34px;color:var(--dim);font:700 clamp(10px,1.1vw,13px)/1.2 Arial,sans-serif;letter-spacing:.07em;padding:0 0 9px;white-space:nowrap;text-align:left}
+#press .press-switch button[aria-pressed=true]{border-bottom:2px solid var(--gold);color:var(--gold)}
+#press .press-register[hidden],#press .press-endorsement[hidden]{display:none!important}
+#press .press-register{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,38px);min-width:0}
+#press .press-entry{display:grid;grid-template-rows:clamp(140px,37dvh,330px) auto;min-width:0;gap:14px;padding:0 0 15px;border-bottom:1px solid #e6cda050;color:var(--off);text-decoration:none}
+#press .press-media{display:flex;justify-content:center;align-items:center;min-width:0;min-height:0;overflow:hidden}
+#press .press-media>img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;transition:filter .2s ease}
+#press .press-video-frame{width:100%;max-width:340px;aspect-ratio:1.53;overflow:hidden}
+#press .press-video-frame img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;transition:filter .2s ease}
+#press .press-entry:hover .press-media img{filter:brightness(1.08)}
+#press .press-entry-copy{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0}
+#press .press-entry h3{font-size:clamp(24px,3.2vw,45px);line-height:.99;color:var(--off);margin:0;overflow-wrap:break-word}
+#press .press-kicker{font-size:clamp(10px,1vw,12px);font-weight:700;letter-spacing:.10em;line-height:1.4;color:var(--gold)}
+#press .press-kicker span{color:var(--dim);white-space:nowrap}
+#press .press-link{font-size:clamp(10px,1vw,12px);line-height:1.4;letter-spacing:.055em;color:var(--dim)}
+#press .press-entry:hover .press-link{color:var(--gold)}
+#press .press-endorsement{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(30px,6vw,80px);align-items:center;flex:1;min-height:0;min-width:0}
+#press .press-statement{margin:0;min-width:0;padding:0 0 0 clamp(15px,2.5vw,36px);border-left:2px solid var(--gold)}
+#press .press-statement blockquote{font:italic clamp(25px,3.1vw,43px)/1.26 Georgia,serif;color:var(--off);margin:0 0 20px}
+#press .press-statement figcaption{display:flex;flex-direction:column;gap:5px;font:11px/1.45 Arial,sans-serif;color:var(--dim)}
+#press .press-statement figcaption strong{font-weight:700;color:var(--gold);letter-spacing:.12em}
+#press .press-professional{display:flex;flex-direction:column;gap:22px;min-width:0}
+#press .press-recognition{display:flex;align-items:center;gap:13px;min-width:0;padding-block:13px;border-block:1px solid #e6cda050}
+#press .press-recognition img{width:64px;height:64px;flex:none;object-fit:cover}
+#press .press-recognition h3{font-size:clamp(22px,2.4vw,32px);line-height:1;margin:5px 0}
+#press .press-recognition p{font-size:12px;line-height:1.4;color:var(--dim)}
+#press .press-contact{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0}
+#press .press-contact h3{font-size:clamp(23px,2.7vw,38px);line-height:1}
+#press .press-contact .booking-contact-link{font-size:clamp(12px,1.5vw,15px);max-width:100%;overflow-wrap:anywhere}
+#press .press-contact nav{display:flex;flex-wrap:wrap;gap:16px;margin-top:8px;color:var(--dim);font:700 10px/1.4 Arial,sans-serif;letter-spacing:.08em}
+#press .press-contact nav a:hover{color:var(--gold)}
+@media(max-width:700px){
+#press .press-switch{gap:16px;margin-bottom:8px}
+#press .press-register{display:flex;flex-direction:column;gap:0}
+#press .press-entry{display:grid;grid-template-columns:minmax(0,41%) minmax(0,1fr);grid-template-rows:none;align-items:center;gap:15px;min-height:clamp(104px,17dvh,145px);padding:8px 0}
+#press .press-entry:first-child{border-top:1px solid #e6cda050}
+#press .press-media{height:clamp(94px,16dvh,138px)}
+#press .press-video-frame{max-width:100%;width:100%}
+#press .press-entry-copy{gap:6px}
+#press .press-entry h3{font-size:clamp(22px,6vw,31px)}
+#press .press-endorsement{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:19px;padding:10px 0 12px;flex:none}
+#press .press-statement{padding-left:15px}
+#press .press-statement blockquote{font-size:clamp(22px,5.4vw,30px);line-height:1.28;margin-bottom:13px}
+#press .press-professional{gap:16px}
+#press .press-recognition{padding-block:10px}
+#press .press-recognition img{width:52px;height:52px}
+#press .press-contact{gap:6px}
+#press .press-contact nav{margin-top:5px}
+}
+@media(max-width:360px){#press .press-switch{gap:12px}#press .press-switch button{font-size:9px;letter-spacing:.04em}#press .press-entry{gap:11px}#press .press-entry h3{font-size:21px}}
