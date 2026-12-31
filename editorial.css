@@ -1094,3 +1094,78 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 }
 @media(max-width:360px){#cover .dossier-hero-text h1{font-size:54px}#cover .dossier-role{font-size:.57rem}}
 @media(prefers-reduced-motion:reduce){#cover #livingCollage .reel-exposure.reel-forward.visible{animation:none!important}}
+
+/* The artist mark and full-bleed, face-aware reel. */
+#cover .dossier-hero-text .signature-title{position:relative;width:min(100%,490px);height:clamp(82px,13vw,162px);overflow:hidden;line-height:0;isolation:isolate}
+#cover .signature-title img{position:absolute;width:100%;max-width:none;height:auto;left:0;top:50%;transform:translateY(-48%);mix-blend-mode:screen;display:block}
+#cover .dossier-hero-text{gap:2px}
+#cover #livingCollage .reel-frame-image,#artist #artistCollage .reel-frame-image{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;mask-image:none;display:block}
+#cover #livingCollage .reel-exposure.reel-forward.visible{animation:cover-reel-drift 3.3s ease-out both}
+@keyframes cover-reel-drift{from{transform:scale(1)}to{transform:scale(1.018)}}
+#cover #livingCollage::after{background:linear-gradient(0deg,#110e12 0%,#110e1250 7%,transparent 20%)}
+@media(max-width:650px){#cover .dossier-hero{height:clamp(355px,48dvh,450px)}#cover .dossier-hero-text .signature-title{height:clamp(78px,24vw,105px);width:min(100%,375px)}}
+
+/* Native playback controls remain available only when an embed needs help. */
+.dossier-records{position:relative}
+#dossierListening.compact{position:absolute!important;top:0;left:0;width:100%;height:80px;overflow:hidden;clip-path:inset(50%);opacity:0;pointer-events:none;z-index:-1;margin:0;padding:0;border:0}
+#dossierListening.compact .dossier-listen-head,#dossierListening.compact .dossier-listen-status{display:none}
+#cover .dossier-press-preview{background:#bcb2a4;grid-template-columns:1fr 1fr;grid-template-rows:1fr;padding:0;gap:2px;overflow:hidden}
+#cover .dossier-press-preview>img{width:100%;height:100%;object-fit:cover;object-position:50% 33%}
+#cover .dossier-film-preview>img{object-position:center;filter:none}
+
+/* A true editorial press spread, not a stack of cards. */
+#press{background:#efeae0;color:#171414;overflow:auto;padding:clamp(18px,3vw,44px) 5vw}
+#press .spread-heading h2{font:900 clamp(54px,8vw,112px)/.8 Display,Impact,sans-serif;color:#161311;letter-spacing:-.02em}
+#press .spread-heading{padding-bottom:15px;border-bottom:2px solid #1d1713;margin-bottom:12px}
+#press .press-switch button{color:#766a5e;border-color:#b8aa99}
+#press .press-switch button[aria-pressed=true]{color:#201914;border-color:#201914}
+#press .press-register{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);grid-template-rows:auto auto;gap:18px 28px;align-items:start}
+#press .press-entry{color:#171414;display:flex;flex-direction:column;gap:9px;border-bottom:1px solid #baae9f;padding:0 0 14px;min-height:0}
+#press .press-entry h3{font:500 clamp(23px,3vw,43px)/.98 Georgia,serif;letter-spacing:-.045em;color:#171414}
+#press .press-entry-copy{height:auto;gap:9px}
+#press .press-kicker{color:#796043;font-size:10px;letter-spacing:.09em}
+#press .press-kicker span{color:#776c60}
+#press .press-link{color:#2a2119;font-weight:700;letter-spacing:.06em;font-size:10px;margin-top:5px}
+#press .press-entry:hover .press-link{color:#79583a}
+#press .press-feature{grid-row:span 2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);align-items:center;gap:clamp(14px,2.2vw,30px);padding:0 0 16px}
+#press .press-feature .press-media{height:auto;width:100%;display:block}
+#press .press-feature .press-media img{width:100%;height:auto;max-width:none;max-height:none;object-fit:contain;display:block}
+#press .press-feature h3{font-size:clamp(34px,4vw,69px);line-height:.95}
+#press .press-interview .press-media,#press .press-award .press-media{width:100%;height:auto;justify-content:start;align-items:start}
+#press .press-interview .press-video-frame{width:100%;max-width:none;aspect-ratio:16/9}
+#press .press-interview .press-video-frame img{object-fit:contain;background:#fff}
+#press .press-award{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);align-items:center}
+#press .press-award .press-media img{width:100%;height:auto;max-height:none}
+#press .press-statement{border:0;padding:0}
+#press .press-statement blockquote{color:#171414;font:italic clamp(29px,4vw,54px)/1.12 Georgia,serif;letter-spacing:-.03em}
+#press .press-statement figcaption,#press .press-statement figcaption strong,#press .press-recognition p,#press .press-contact nav{color:#78624a}
+#press .press-recognition{border-color:#b4a798}
+#press .press-contact .booking-contact-link{color:#57442f}
+@media(max-width:700px){
+ #press .press-register{grid-template-columns:1fr 1fr;gap:17px 13px}
+ #press .press-entry:first-child{border-top:0}
+ #press .press-feature{grid-column:1/-1;grid-row:auto;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:center}
+ #press .press-feature h3{font-size:clamp(27px,7vw,39px)}
+ #press .press-entry h3{font-size:clamp(21px,5.5vw,30px)}
+ #press .press-feature h3{font-size:clamp(27px,7vw,39px)}
+ #press .press-award{display:flex}
+ #press .press-interview .press-media,#press .press-award .press-media{height:auto;aspect-ratio:auto}
+ #press .press-switch{margin-bottom:12px}
+ #press .press-kicker span{white-space:normal}
+ #press .press-endorsement{gap:23px}
+}
+
+/* Artist feature: selectable eras plus the established proof points. */
+#artist .artist-side{display:grid;grid-template-rows:minmax(0,1fr) auto;position:relative;overflow:hidden;background:#181417}
+#artist #artistCollage{position:relative;inset:auto;min-height:0;height:100%;width:100%}
+#artist #artistCollage .collage-world-center{mask-image:none!important}
+#artist #artistCollage .reel-exposure{display:flex;align-items:center;justify-content:center;overflow:hidden}
+#artist #artistCollage::after{background:linear-gradient(0deg,#110e12 0%,transparent 18%)}
+#artist .artist-era-rail{display:flex;gap:7px;justify-content:center;padding:8px 12px 28px;background:#111010;z-index:7}
+#artist .artist-era-rail button{width:clamp(32px,5vw,58px);aspect-ratio:1;overflow:hidden;padding:0;background:none;border:1px solid #6d615a}
+#artist .artist-era-rail button[aria-pressed=true]{border:2px solid var(--gold)}
+#artist .artist-era-rail img{width:100%;height:100%;object-fit:cover;object-position:center 24%}
+#artist .era-gallery-link{bottom:5px;padding-top:4px;font-size:.61rem;z-index:8;border-top:0}
+#artist .artist-copy h2{font-size:clamp(32px,5.2vw,76px);letter-spacing:-.04em}
+#artist .artist-bio .artist-manifesto{font:italic clamp(24px,3vw,40px)/1.05 Georgia,serif;color:var(--gold);letter-spacing:-.02em}
+@media(max-width:650px){#artist .artist-side{height:clamp(290px,37dvh,355px);min-height:290px;flex:none}#artist .artist-copy h2{font-size:clamp(36px,10vw,53px)}#artist .artist-copy{gap:13px}}
