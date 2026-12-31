@@ -1067,3 +1067,30 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 #press .press-entry:hover .press-link{text-decoration:underline;text-underline-offset:4px}
 @media(min-width:701px){#press .press-media{justify-content:flex-start;align-items:flex-end}#press .press-video-frame{align-self:flex-end}#press .press-entry{grid-template-rows:clamp(140px,37dvh,320px) auto}#press .press-register{gap:clamp(20px,4vw,54px)}}
 @media(max-width:700px){#press .press-entry-copy{height:auto}#press .press-link{margin-top:0}#press .press-kicker{letter-spacing:.06em}}
+
+/* Front-page reel: photograph-led framing, with the masthead in its own tonal space. */
+#cover .dossier-hero{grid-template-rows:minmax(0,1fr);background:#110e12}
+#cover .dossier-hero .dossier-portrait{display:grid;grid-template-rows:minmax(0,1fr) auto;background:radial-gradient(ellipse at 50% 25%,#262126,#110e12 85%);isolation:isolate}
+#cover #livingCollage{position:relative;inset:auto;width:100%;height:100%;min-height:0;isolation:isolate;background:#171319;overflow:hidden}
+#cover #livingCollage::before{content:"";position:absolute;inset:-20px;background-image:var(--reel-image);background-size:cover;background-position:center;filter:blur(22px) saturate(.85) brightness(.58);opacity:.83;z-index:0;pointer-events:none}
+#cover #livingCollage::after{z-index:4;background:linear-gradient(0deg,#110e12 0%,#110e1266 8%,transparent 24%);pointer-events:none}
+#cover #livingCollage .collage-world-center{mask-image:none!important;overflow:hidden}
+#cover #livingCollage .reel-exposure{display:flex;align-items:center;justify-content:center;transform:none;overflow:hidden}
+#cover #livingCollage .reel-exposure.reel-forward.visible{animation:cover-reel-drift 3.3s ease-out both}
+#cover #livingCollage .reel-frame-image{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);filter:none}
+@keyframes cover-reel-drift{from{transform:scale(.985)}to{transform:scale(1.008)}}
+#cover .dossier-hero-text{position:relative;left:auto;right:auto;bottom:auto;z-index:4;gap:8px;padding:0 clamp(18px,3vw,42px) clamp(14px,2vw,25px);background:#110e12;pointer-events:none}
+#cover .dossier-hero-text h1{font-size:clamp(58px,8vw,126px);line-height:.9;text-shadow:none;max-width:100%}
+#cover .dossier-role{max-width:none}
+#cover .dossier-profile-link{position:absolute;right:clamp(18px,3vw,42px);bottom:clamp(14px,2vw,25px)}
+@media(max-width:900px) and (min-width:651px){#cover .dossier-hero-text h1{font-size:clamp(48px,7vw,75px)}#cover .dossier-role{max-width:68%;font-size:.65rem}}
+@media(max-width:650px){
+ #cover .dossier-hero{height:clamp(315px,44dvh,395px)}
+ #cover .dossier-hero-text{padding:0 4.5vw 11px;gap:5px}
+ #cover .dossier-hero-text h1{font-size:clamp(53px,16.5vw,82px);line-height:.89}
+ #cover .dossier-role{font-size:.63rem;max-width:70%}
+ #cover .dossier-profile-link{right:4.5vw;bottom:11px}
+ #cover #livingCollage::before{filter:blur(18px) saturate(.86) brightness(.62)}
+}
+@media(max-width:360px){#cover .dossier-hero-text h1{font-size:54px}#cover .dossier-role{font-size:.57rem}}
+@media(prefers-reduced-motion:reduce){#cover #livingCollage .reel-exposure.reel-forward.visible{animation:none!important}}
