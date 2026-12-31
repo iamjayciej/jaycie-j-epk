@@ -177,7 +177,7 @@ dossierTimeline.addEventListener('pointermove',e=>{
 ['pointerup','pointercancel','lostpointercapture'].forEach(evt=>dossierTimeline.addEventListener(evt,()=>{railGesture=null}));
 dossierTimeline.addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;e.preventDefault();const i=clamp(dossierSelected+(e.key==='ArrowLeft'?-1:1),0,records.length-1);chooseDossierRecord(i);dossierTimeline.children[i].focus()});
 window.updateDossierSelection=i=>{if(i!==dossierSelected)chooseDossierRecord(i)};
-document.querySelectorAll('[data-venue-pin]').forEach(pin=>{const point=points[Number(pin.dataset.venuePin)];pin.style.left=point.x*100+'%';pin.style.top=point.y*100+'%'});
+
 
 // In-app booking sheet; a mail client is optional for viewing and copying the contact.
 const bookingDialog=document.querySelector('#bookingDialog');
