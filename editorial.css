@@ -976,3 +976,5 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 #dossierPreview,#previewFrame{display:none!important}
 .clipping img{height:260px!important;width:100%!important;object-fit:cover!important}
 .collage{display:grid!important;gap:16px}
+.clipping img{object-fit:contain!important;background:#111}
+.clipping{transform:none!important}
