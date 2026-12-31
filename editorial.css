@@ -1169,3 +1169,22 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 #artist .artist-copy h2{font-size:clamp(32px,5.2vw,76px);letter-spacing:-.04em}
 #artist .artist-bio .artist-manifesto{font:italic clamp(24px,3vw,40px)/1.05 Georgia,serif;color:var(--gold);letter-spacing:-.02em}
 @media(max-width:650px){#artist .artist-side{height:clamp(290px,37dvh,355px);min-height:290px;flex:none}#artist .artist-copy h2{font-size:clamp(36px,10vw,53px)}#artist .artist-copy{gap:13px}}
+
+
+/* EPK polish — unobstructed portraits, complete interview artwork, persistent venue navigation. */
+#cover .dossier-press-preview{grid-template-columns:minmax(0,.74fr) minmax(0,1.26fr);background:#111}
+#cover .dossier-press-preview>img{min-width:0;min-height:0}
+#cover .dossier-press-preview>img:first-child{object-position:50% 30%}
+#cover .dossier-press-preview>img:nth-child(2){object-fit:contain;object-position:center;background:#fff}
+#cover .dossier-press-object .dossier-object-label{min-width:0;overflow-wrap:normal}
+#artist .artist-side{grid-template-rows:minmax(0,1fr)}
+#artist .era-gallery-link{bottom:12px;padding:8px 0;background:none;text-shadow:0 1px 8px #000}
+#eraDialog .era-gallery{display:none}
+#eraDialog .era-photo{height:min(72dvh,720px)}
+#venueOverlay{flex:0 0 auto;max-width:100%;overflow:visible}
+#venueOverlay .venue-map-card{display:grid;grid-template-columns:110px minmax(0,1fr);width:100%;min-width:0;align-items:start}
+#venueOverlay .venue-map-card>img{width:110px!important;height:120px!important;min-height:0;object-fit:cover}
+#venueOverlay .vmc-body{min-width:0;padding-right:25px;overflow-wrap:anywhere}
+#venueOverlay .vmc-step{grid-column:1/-1;display:flex;justify-content:space-between;margin:0;padding:8px 12px;border-top:1px solid #8b795f55;background:#171310;border-radius:0 0 10px 10px}
+#venueOverlay .vmc-step button{min-width:48px;min-height:44px;flex:0 0 auto;display:grid;place-items:center;padding:0}
+@media(max-width:700px){#venueOverlay .venue-map-card{grid-template-columns:96px minmax(0,1fr)}#venueOverlay .venue-map-card>img{width:96px!important}#venueOverlay .vmc-body{padding:10px 22px 8px 12px}}
