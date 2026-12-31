@@ -58,9 +58,9 @@ function selectVenue(i){
   const step=document.createElement('div');step.className='vmc-step';
   const prev=document.createElement('button');prev.type='button';prev.textContent='←';prev.setAttribute('aria-label','Previous venue');prev.onclick=()=>selectVenue(selected-1);
   const next=document.createElement('button');next.type='button';next.textContent='→';next.setAttribute('aria-label','Next venue');next.onclick=()=>selectVenue(selected+1);
-  step.append(prev,next);body.append(step);
-  card.append(im,body);
-  let ov=document.querySelector('#venueOverlay');if(!ov){ov=document.createElement('div');ov.id='venueOverlay';mapEl.parentElement.style.position='relative';mapEl.parentElement.after(ov)}ov.innerHTML='';const x=document.createElement('button');x.textContent='×';x.className='vo-close';x.onclick=()=>{ov.remove()};ov.append(x,card);venuePopup={remove:()=>ov.remove()};
+  step.append(prev,next);
+  card.append(im,body,step);
+  let ov=document.querySelector('#venueOverlay');if(!ov){ov=document.createElement('div');ov.id='venueOverlay';mapEl.parentElement.style.position='relative';mapEl.parentElement.after(ov)}ov.innerHTML='';const x=document.createElement('button');x.textContent='×';x.className='vo-close';x.onclick=()=>{ov.remove()};ov.append(x,card);venuePopup={remove:()=>ov.remove()};if(!ov.getBoundingClientRect().height)return;const bounds=ov.getBoundingClientRect(),page=document.querySelector('#stages').getBoundingClientRect();if(bounds.bottom>page.bottom)ov.scrollIntoView({block:'nearest',behavior:'instant'});
 }
 venues.forEach((v,i)=>{let b=document.createElement('button');b.textContent=v.name;b.onclick=()=>selectVenue(i);index.append(b);let d=document.createElement('button'),im=document.createElement('img'),label=document.createElement('span');im.src=v.photo;im.alt='';label.textContent=v.name;d.append(im,label);d.onclick=()=>{document.querySelector('#directoryDialog').close();selectVenue(i)};document.querySelector('#venueDirectory').append(d)});
 document.querySelector('#overview').onclick=()=>setRegion('us');document.querySelector('#flZoom').onclick=()=>setRegion('florida');document.querySelectorAll('[data-atlas-region]').forEach(b=>b.onclick=()=>b.dataset.atlasRegion==='florida'?setRegion('florida'):selectVenue(Number(b.dataset.atlasRegion)));document.querySelector('#allPhotos').onclick=()=>document.querySelector('#directoryDialog').showModal();document.querySelector('#overview').setAttribute('aria-pressed','true');
