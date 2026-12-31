@@ -17,7 +17,7 @@ function boundsOf(ids){const b=new maplibregl.LngLatBounds();ids.forEach(i=>b.ex
 function initAtlas(){
   if(atlas){atlas.resize();return}
   if(!window.maplibregl)return;
-  atlas=new maplibregl.Map({container:'atlasMap',style:{version:8,sources:{osm:{type:'raster',tiles:['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],tileSize:256,attribution:'© OpenStreetMap contributors'}},layers:[{id:'osm',type:'raster',source:'osm',paint:{'raster-saturation':-0.55,'raster-contrast':0.08,'raster-brightness-min':0.12}}]},center:[-86,31],zoom:3.6,attributionControl:{compact:true}});
+  atlas=new maplibregl.Map({container:'atlasMap',style:{version:8,sources:{osm:{type:'raster',tiles:['https://basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png'],tileSize:256,attribution:'© OpenStreetMap contributors'}},layers:[{id:'osm',type:'raster',source:'osm',paint:{'raster-saturation':-0.55,'raster-contrast':0.08,'raster-brightness-min':0.12}}]},center:[-86,31],zoom:3.6,attributionControl:{compact:true}});
   atlas.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');
   atlas.scrollZoom.enable();
   venues.forEach((v,i)=>{
