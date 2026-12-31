@@ -971,3 +971,5 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 .press-card img,.press-grid img{height:220px!important;width:100%!important;object-fit:cover!important}
 #venueOverlay img{height:120px!important;object-fit:cover}
 .vmc-step button{width:44px;height:44px;font-size:22px}
+.dossier-portraits,.reel-progress,.collage-world-a,.collage-world-b,.collage-world-c,.collage-world-d{display:none!important}
+.collage-world-center{inset:0!important;width:100%!important;height:100%!important;opacity:1!important}
