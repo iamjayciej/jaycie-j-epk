@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111010"><title>JAYCIE J — Representation Dossier</title><link rel="stylesheet" href="editorial.css"><link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet"></head><body>
+<header class="masthead dossier-mast"><span class="dossier-edition">REPRESENTATION DOSSIER <span>2027</span></span><button class="dossier-return" data-show="cover" aria-label="Return to representation dossier"><span aria-hidden="true">×</span> DOSSIER</button><button type="button" class="booking" data-open-bookings aria-haspopup="dialog">BOOKINGS</button></header>
+<main id="spread">
+<section class="page cover dossier" id="cover" aria-labelledby="cover-title">
+ <div class="dossier-scene">
+  <div class="dossier-hero">
+   <button class="dossier-portrait" data-show="artist" aria-label="Explore JAYCIE J's artist profile">
+     <div class="dossier-image-field" id="livingCollage">
+      <div class="collage-world collage-world-a" aria-hidden="true"></div>
+      <div class="collage-world collage-world-b" aria-hidden="true"></div>
+      <div class="collage-world collage-world-c" aria-hidden="true"></div>
+      <div class="collage-world collage-world-d" aria-hidden="true"></div>
+      <div class="collage-world collage-world-center" id="dossierHeroImage" role="img" aria-label="JAYCIE J performing live"></div>
+     </div>
+     <div class="dossier-hero-text">
+       <h1 id="cover-title">JAYCIE J</h1>
+       <div class="dossier-role">RAPPER / SINGER / SONGWRITER</div>
+       <span class="dossier-profile-link">ARTIST PROFILE <span>+</span></span>
+     </div>
+   </button>
+   <div class="reel-progress" aria-hidden="true"><i id="reelProgress"></i></div>
+   <div class="dossier-portraits" aria-label="Choose a visual world">
+     <button data-portrait="0" aria-pressed="true" aria-label="Live performance"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/live-cover.jpg" alt=""></button>
+     <button data-portrait="1" aria-pressed="false" aria-label="Shut Up"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/era-shut-up.jpg" alt=""></button>
+     <button data-portrait="2" aria-pressed="false" aria-label="TAG"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/era-tag.jpg" alt=""></button>
+     <button data-portrait="3" aria-pressed="false" aria-label="Cinematic editorial"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/era-spotlight.jpg" alt=""></button>
+     <button data-portrait="4" aria-pressed="false" aria-label="Cosmic visual"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/era-cosmic.jpg" alt=""></button>
+     <button data-portrait="5" aria-pressed="false" aria-label="Bayou and water"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/era-bayou.jpg" alt=""></button>
+     <button id="collageMotion" class="collage-motion" aria-label="Pause automatic portrait changes" aria-pressed="false">Ⅱ</button>
+   </div>
+  </div>
+  <div class="dossier-archive">
+   <section class="dossier-records" aria-label="Interactive release timeline">
+    <div class="dossier-section-head"><h2>THE RECORDS</h2><button data-show="records" class="dossier-link">ALL 9 RELEASES</button></div>
+    <div class="dossier-record-display" aria-live="polite">
+     <div class="dossier-disc"><span class="dossier-spinning-disc"></span><img id="dossierRecordCover" src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/tothetop.jpg" alt="TO THE TOP cover artwork"></div>
+     <div class="dossier-track-copy"><p id="dossierTrackYear">2026</p><h3 id="dossierTrackName">TO THE TOP</h3><div class="dossier-track-stat"><strong id="dossierTrackPlays">3,984</strong><span>Spotify streams</span></div><button id="dossierTrackOpen" class="dossier-link">RELEASE DETAILS</button></div>
+     <div class="dossier-catalog-stat"><strong>97,093</strong><span>Catalog streams</span><div id="dossierBars" class="dossier-bars" aria-label="Relative streams by release"></div></div>
+    </div>
+    <div class="dossier-time-rail"><div id="dossierTimeline" aria-label="Select a release, oldest to newest"></div><div class="dossier-year-line"><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div></div>
+   </section>
+   <div class="dossier-evidence">
+    <button class="dossier-object dossier-map-object" data-show="stages">
+     <div class="dossier-map-preview"><div class="dossier-map-field"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/map.png" alt="Geographic map of United States performance venues"><span class="preview-pin pin-la" data-venue-pin="13"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/venue-14.jpg" alt=""></span><span class="preview-pin pin-ga" data-venue-pin="12"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/venue-13.jpg" alt=""></span><span class="preview-pin pin-fl" data-venue-pin="10"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/venue-11.jpg" alt=""></span></div></div>
+     <span class="dossier-object-label"><span><strong>18</strong> LIVE VENUES</span><span>PERFORMANCE MAP</span></span>
+    </button>
+    <button class="dossier-object dossier-film-object" data-show="cinema">
+      <div class="dossier-film-preview"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/reel.jpg" alt="Performance reel thumbnail"><span class="dossier-play" aria-hidden="true">▶</span></div>
+      <span class="dossier-object-label"><span>PERFORMANCE REEL</span><span>SCREENING ROOM</span></span>
+    </button>
+    <button class="dossier-object dossier-press-object" data-show="press">
+      <div class="dossier-press-preview"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/voyage.png" alt="Voyage Miami logo"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/pixel.jpg" alt="Pixel Cinema logo"></div>
+      <span class="dossier-object-label"><span>PRESS &amp; RECOGNITION</span><span>MEDIA ARCHIVE</span></span>
+    </button>
+   </div>
+   <div class="dossier-footline"><span>Golden Gram nominee · LitFest Jacksonville · Opened for Bri Biase</span><button data-show="artist" data-open-impact="true" class="dossier-link">REACH &amp; IMPACT</button></div>
+  </div>
+ </div>
+</section>
+<section class="page artist" id="artist" aria-labelledby="artist-title" hidden>
+ <div class="artist-side era-composition">
+   <div class="era-canvas" id="artistCollage" role="img" aria-label="A living composition of JAYCIE J's different visual worlds">
+    <div class="collage-world collage-world-a" aria-hidden="true"></div>
+    <div class="collage-world collage-world-b" aria-hidden="true"></div>
+    <div class="collage-world collage-world-c" aria-hidden="true"></div>
+    <div class="collage-world collage-world-d" aria-hidden="true"></div>
+    <div class="collage-world collage-world-center" aria-hidden="true"></div>
+   </div>
+   <button class="era-gallery-link" id="eraOpen">EXPLORE THE VISUAL ARCHIVE <span aria-hidden="true">＋</span></button>
+ </div>
+ <div class="artist-copy">
+  <div class="artist-tabs mobile-tabs" role="group" aria-label="Artist information"><button data-artist-view="bio" aria-pressed="true">THE ARTIST</button><button data-artist-view="stats" aria-pressed="false">REACH &amp; IMPACT</button></div>
+  <h2 id="artist-title">JAYCIE J</h2>
+  <div class="artist-bio">
+   <p>JAYCIE J is a rapper, singer and songwriter from Houma, Louisiana, but knowing that only gets you so far. Her music has little interest in deciding which version of her gets the microphone. What matters more is what happens when all of it belongs to the same person.</p>
+   <p class="bio-roots-desktop">Her musical foundations were laid in a Baptist church choir, yet her debut found a second life in electronic music, and her first feature ventured into pop. Southern by nature and drawn to the spectacle, she makes music that turns a room into a show.</p><details class="bio-roots-mobile"><summary>Musical roots &amp; sound</summary><p>Her musical foundations were laid in a Baptist church choir, yet her debut found a second life in electronic music, and her first feature ventured into pop. Southern by nature and drawn to the spectacle, she makes music that turns a room into a show.</p></details>
+   <div class="artist-proof"><a href="#stages" data-show="stages"><strong>18</strong><span>Live venues</span></a><a href="#records" data-show="records"><strong>9</strong><span>Releases & features</span></a><a href="#press" data-show="press"><strong>2023</strong><span>Golden Gram nominee</span></a></div>
+   <div class="artist-credits"><span>LitFest Jacksonville</span><span>Opened for Bri Biase</span><span>Voyage Miami</span><span>Pixel Cinema</span></div>
+  </div>
+  <div class="artist-stats">
+   <div class="impact-title"><h3>THE BODY OF WORK</h3><p>Career milestones across music, visuals and live stages.</p></div>
+   <div class="impact-hero"><strong id="impactStreams">97,093</strong><span>Spotify streams across 9 documented tracks</span><a href="#records" data-show="records">VIEW TRACK ANALYTICS</a></div>
+   <div class="impact-pair"><div><strong>637K</strong><span>Views on one YouTube Short</span></div><div><strong>18</strong><span>Live performance venues</span></div></div>
+   <div class="collab-proof"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/tothetop.jpg" alt="FOCUS cover"><div><strong>TO THE TOP</strong><span>Baby Rouge × JAYCIE J</span><span>#7 on Baby Rouge's Spotify Popular list · 3,984 streams</span></div></div>
+   <details class="audience-snapshot"><summary>Audience snapshot <span>DEC 30, 2026</span></summary><div class="audience-data">
+    <div class="audience-platform"><h3>SPOTIFY · HISTORICAL SNAPSHOT</h3><dl><div><dt>Monthly listeners</dt><dd>5,004</dd></div></dl><button id="historicSpotifyProof" class="dossier-link">VIEW SCREENSHOT</button></div><div class="audience-platform"><h3>INSTAGRAM</h3><dl><div><dt>Followers</dt><dd>9.8K</dd></div><div><dt>30-day views</dt><dd>1.7K</dd></div><div><dt>Published posts</dt><dd>132</dd></div><div><dt>Following</dt><dd>940</dd></div></dl></div>
+    <div class="audience-platform"><h3>SPOTIFY</h3><dl><div><dt>Monthly listeners</dt><dd>45</dd></div><div><dt>Catalog tracks</dt><dd>9</dd></div><div><dt>Most-streamed track</dt><dd>31,860</dd></div></dl></div>
+   </div><small>Instagram was recorded before the ongoing audience cleanup. These are point-in-time measures, not career totals or evidence of a change in audience interest.</small></details>
+   <small>Track counts: Dec 30–31, 2026; Baby Rouge ranking verified Dec 31. YouTube figure from supplied channel screenshot. Rankings and current metrics may change.</small>
+  </div>
+ </div>
+</section>
+<section class="page records" id="records" aria-labelledby="records-title" hidden>
+ <div class="spread-heading"><h2 id="records-title">THE RECORDS</h2><a class="textlink" href="https://open.spotify.com/artist/6cF5WKpdlgt1ABI1QcAy2D" target="_blank" rel="noopener">FULL DISCOGRAPHY ↗</a></div>
+ <div class="record-mobile-tabs mobile-tabs" role="group" aria-label="Music views"><button data-record-view="detail" aria-pressed="true">RELEASE DETAILS</button><button data-record-view="chart" aria-pressed="false">STREAM ANALYTICS</button></div>
+ <div class="record-layout"><div class="record-main"><div class="cd"><div class="cd-hole"></div></div><img id="recordCover" class="record-cover" src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/shutup.jpg" alt="Shut Up cover art"><span class="tape tape1"></span><span class="tape tape2"></span></div>
+ <div class="record-copy" aria-live="polite"><h3 id="recordName">SHUT UP</h3><p id="recordType">Single · 2023</p><div class="record-metrics"><div><strong id="recordPlays">14,572</strong><span>Spotify streams</span></div><div><strong id="recordShare">15.0%</strong><span>Catalog share</span></div><div><strong id="recordRank">#2 of 9</strong><span>Stream rank</span></div></div><a id="recordListen" class="paper-button" target="_blank" rel="noopener" href="https://open.spotify.com/track/5E5ydnO8GZ3FWaS1qCZGpF">LISTEN ON SPOTIFY</a></div>
+ <div class="record-analytics"><div class="analytics-head"><div><p class="eyebrow">SPOTIFY STREAMS</p><strong id="catalogTotal">97,093</strong></div><span>9 REPORTED TRACKS<br>DEC 30–31, 2026</span></div><div id="recordChart" class="stream-chart" aria-label="Spotify streams by release, oldest first"></div><p class="chart-note">Catalog share and rank use all nine documented tracks. Counts captured Dec 30–31, 2026.</p></div></div>
+ <div class="record-shelf-heading"><span>2023</span><span>2026</span></div><div class="record-shelf" id="recordShelf" aria-label="Choose record, oldest to newest"></div>
+</section>
+<section class="page stages" id="stages" aria-labelledby="stages-title" hidden>
+ <div class="spread-heading"><div><p class="eyebrow">18 LIVE PERFORMANCE VENUES</p><h2 id="stages-title">PERFORMANCE ATLAS</h2></div><div class="view-controls"><button id="overview">U.S. MAP</button><button id="flZoom">SOUTH FLORIDA</button><button id="directoryOpen" aria-controls="directoryDialog">ALL 18</button></div></div>
+ <div class="atlas-layout"><div class="atlas-map" id="atlasMap" aria-label="Interactive map of eighteen performance venues"></div></div>
+ <div class="atlas-locations" aria-label="Explore regions"><button data-atlas-region="13">METAIRIE <span>1 venue</span></button><button data-atlas-region="12">ATLANTA <span>1 venue</span></button><button data-atlas-region="11">JACKSONVILLE <span>1 venue</span></button><button data-atlas-region="florida">SOUTH FLORIDA <span>15 venues</span></button></div><div class="atlas-footer"><span id="atlasHint">Tap a photo to explore a performance. Drag to move, scroll or pinch to zoom.</span><button id="allPhotos" type="button">VIEW ALL 18 VENUES</button></div>
+ <div class="venue-index" id="venueIndex" aria-label="Select a venue"></div>
+</section>
+<section class="page cinema" id="cinema" aria-labelledby="cinema-title" hidden>
+ <div class="spread-heading"><h2 id="cinema-title">THE SCREENING ROOM</h2><span class="eyebrow">PERFORMANCE / MUSIC</span></div>
+ <div class="cinema-layout"><a class="film-screen" id="filmLink" href="https://youtube.com/shorts/a-PE-GKEnu8" target="_blank" rel="noopener"><img id="filmImage" src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/reel.jpg" alt="JAYCIE J live performance reel"><span class="play">▶</span></a><div class="film-caption"><p class="eyebrow" id="filmType">LIVE PERFORMANCE</p><h3 id="filmTitle">PERFORMANCE REEL</h3><p id="filmDesc">Selected live moments from the JAYCIE J stage archive.</p><a id="filmWatch" href="https://youtube.com/shorts/a-PE-GKEnu8" class="paper-button" target="_blank" rel="noopener">WATCH ON YOUTUBE</a></div></div>
+ <div class="filmstrip"><button data-film="0" class="selected"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/reel.jpg" alt=""><span>PERFORMANCE REEL</span></button><button data-film="1"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/lit.jpg" alt=""><span>DO IT! · LIVE AT LITFEST</span></button><button data-film="2"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/illusions.jpg" alt=""><span>ILLUSIONS · MUSIC VIDEO</span></button><button data-film="3"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/atlanta-performance.jpg" alt=""><span>I LIKE MONEY · ATLANTA</span></button><button data-film="4"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/pixel-interview.jpg" alt=""><span>NOLA SPOTLIGHT · INTERVIEW</span></button></div>
+</section>
+<section class="page press" id="press" aria-labelledby="press-title" hidden>
+ <div class="spread-heading"><h2 id="press-title">THE PRESS ARCHIVE</h2><span class="eyebrow">RECOGNITION & CREDENTIALS</span></div>
+ <div class="mobile-tabs press-tabs" role="group" aria-label="Press archive views"><button data-press-view="clippings" aria-pressed="true">PRESS CLIPPINGS</button><button data-press-view="testimonial" aria-pressed="false">TESTIMONIAL / BOOKINGS</button></div><div class="press-layout"><div class="collage"><a class="clipping voyage" href="https://voyagemia.com/interview/meet-jaycie-jones-of-miami/" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/voyage.png" alt="VoyageMIA"><h3>Meet Jaycie Jones of Miami</h3><span>2024 · ARTIST FEATURE</span></a><a class="clipping pixel" href="https://www.youtube.com/watch?v=0gVHbW2kBnM" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/pixel.jpg" alt="Pixel Cinema logo"><h3>PIXEL CINEMA</h3><span>2025 · NOLA SPOTLIGHT</span></a><div class="clipping golden"><span>2023</span><h3>GOLDEN GRAM</h3><p>Nominee · Emerging Female Entertainer</p></div></div><div class="press-quote"><span class="quote-mark">“</span><blockquote>An amazing performer. Absolute show stopper and crowd rocker. The energy she brought to the building was unmatched. Her level of professionalism was outstanding.</blockquote><p class="eyebrow">BRI BIASE · OWNER, 148 MUSIC GROUP</p><div class="edm"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/killa.jpg" alt="Killa Bitch artwork"><div><strong>EDM TOP HITS</strong><p>Killa Bitch · Electronic music recognition</p></div></div><div class="contact-block"><h3>BOOKINGS</h3><strong>Jacob Martinolich</strong><button class="booking-contact-link" type="button" data-open-bookings>rebellionmandm@gmail.com</button><div><a href="https://www.instagram.com/iamjayciej" target="_blank" rel="noopener">INSTAGRAM</a> · <a href="https://www.youtube.com/@IAmJaycieJ" target="_blank" rel="noopener">YOUTUBE</a> · <a href="https://www.tiktok.com/@iamjayciej" target="_blank" rel="noopener">TIKTOK</a></div></div></div></div>
+</section>
+</main>
+
+<dialog id="bookingDialog" class="editorial-dialog booking-dialog" aria-labelledby="bookingTitle">
+ <div class="dialog-head"><h3 id="bookingTitle">BOOK JAYCIE J</h3><button type="button" data-close="bookingDialog">CLOSE</button></div>
+ <div class="booking-body">
+ <div class="booking-portrait"><img src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/live-cover.jpg" alt="JAYCIE J performing live"></div>
+ <div class="booking-details"><p class="eyebrow">FESTIVALS · LIVE PERFORMANCES · INQUIRIES</p><h4>Artist Management</h4><p>Jacob Martinolich<br>Rebellion M&amp;M</p>
+ <label for="bookingEmail">BOOKING EMAIL</label><input id="bookingEmail" readonly value="rebellionmandm@gmail.com" aria-label="Booking email address">
+ <div class="booking-actions"><a class="booking-primary" href="mailto:rebellionmandm@gmail.com?subject=JAYCIE%20J%20%E2%80%94%20Booking%20Inquiry">EMAIL INQUIRY</a><button type="button" id="copyBookingEmail" class="booking-copy">COPY EMAIL</button></div><p id="bookingStatus" class="booking-status" role="status" aria-live="polite"></p>
+ </div></div>
+ </dialog><dialog id="directoryDialog" class="editorial-dialog"><div class="dialog-head"><h3>THE VENUES</h3><button data-close="directoryDialog">CLOSE</button></div><div class="venue-directory" id="venueDirectory"></div></dialog><dialog id="photoDialog" class="editorial-dialog photo-dialog"><div class="dialog-head"><h3 id="photoDialogTitle">VENUE PHOTO</h3><button data-close="photoDialog">CLOSE</button></div><img id="fullVenuePhoto" alt=""></dialog><dialog id="venueInfo" class="editorial-dialog venue-info"><div class="dialog-head"><span id="venueRegion" class="eyebrow"></span><button data-close="venueInfo">CLOSE</button></div><div class="venue-info-body"><img id="venuePhoto" alt=""><div class="venue-info-copy"><h3 id="venueTitle"></h3><p id="venueEvent"></p><div class="venue-step"><button id="venuePrev" aria-label="Previous venue">←</button><span id="venueCount"></span><button id="venueNext" aria-label="Next venue">→</button></div></div></div></dialog><dialog id="eraDialog" class="editorial-dialog era-dialog"><div class="dialog-head"><h3>VISUAL ARCHIVE</h3><button data-close="eraDialog">CLOSE</button></div><figure class="era-view"><div class="era-photo"><img id="eraFull" alt=""><div id="eraCrop" role="img" hidden></div></div><figcaption><button id="eraPrev" aria-label="Previous portrait">‹</button><span><strong id="eraCaption"></strong><small id="eraSource" hidden></small></span><button id="eraNext" aria-label="Next portrait">›</button></figcaption></figure><div id="eraGallery" class="era-gallery"></div></dialog><script src="https://cdn.jsdelivr.net/gh/iamjayciej/THE-HABITAT@epk-2027/assets/venues.js"></script><script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script><script src="editorial.js"></script></body></html>
