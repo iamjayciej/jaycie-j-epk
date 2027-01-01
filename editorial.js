@@ -1,5 +1,5 @@
 const chapters=['cover','artist','records','stages','cinema','press'];let current='cover';
-function show(name){if(!chapters.includes(name))name='cover';if(name!=='cover'&&window.stopDossierPreview)window.stopDossierPreview();current=name;document.body.dataset.chapter=name;document.querySelectorAll('.page').forEach(p=>{p.hidden=p.id!==name;if(!p.hidden)p.scrollTop=0});document.querySelectorAll('.chapter-nav button').forEach(b=>{b.classList.toggle('active',b.dataset.show===name);b.setAttribute('aria-current',b.dataset.show===name?'page':'false')});if(location.hash!=='#'+name)history.replaceState(null,'','#'+name);if(name==='stages')requestAnimationFrame(renderPins);document.querySelector('.dossier-return').hidden=name==='cover';if(name==='cover'&&window.updateDossierSelection)window.updateDossierSelection(selectedRecord)}
+function show(name){if(!chapters.includes(name))name='cover';if(name!=='cover'&&window.stopDossierPreview){try{window.stopDossierPreview()}catch(e){console.warn('Preview cleanup:',e)}}current=name;document.body.dataset.chapter=name;document.querySelectorAll('.page').forEach(p=>{p.hidden=p.id!==name;if(!p.hidden)p.scrollTop=0});document.querySelectorAll('.chapter-nav button').forEach(b=>{b.classList.toggle('active',b.dataset.show===name);b.setAttribute('aria-current',b.dataset.show===name?'page':'false')});if(location.hash!=='#'+name){try{history.replaceState(null,'','#'+name)}catch(e){}}if(name==='stages')requestAnimationFrame(renderPins);document.querySelector('.dossier-return').hidden=name==='cover';if(name==='cover'&&window.updateDossierSelection)window.updateDossierSelection(selectedRecord)}
 document.querySelectorAll('[data-show]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();show(b.dataset.show)}));window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
 const records=[{"name": "KILLING SPREE", "short": "KILLING SPREE", "type": "First Single", "plays": 9612, "image": "assets/killing.jpg", "url": "https://open.spotify.com/track/2peEyFYRMyvUsxCasHkXRJ", "year": 2023, "duration": "2:26"}, {"name": "SHUT UP", "short": "SHUT UP", "type": "Single", "plays": 14572, "image": "assets/shutup.jpg", "url": "https://open.spotify.com/track/5E5ydnO8GZ3FWaS1qCZGpF", "year": 2023, "duration": "2:14"}, {"name": "KILLA BITCH - ORIGINAL MIX", "short": "KILLA BITCH", "type": "Electronic \u00b7 with DAVID BLK", "plays": 31860, "image": "assets/killa.jpg", "url": "https://open.spotify.com/track/0gA3Wikk2H0APbOMjmQlqe", "year": 2023, "duration": "4:04"}, {"name": "ILLUSIONS", "short": "ILLUSIONS", "type": "Single", "plays": 7358, "image": "assets/illusions-cover.jpg", "url": "https://open.spotify.com/track/0hqUECsISZjHxXLrVCqC2r", "year": 2023, "duration": "2:25", "date": "Dec 25, 2023"}, {"name": "TAG", "short": "TAG", "type": "Single", "plays": 7411, "image": "assets/tag.jpg", "url": "https://open.spotify.com/track/2vgjYPF5gCbeFmrTgq2TX0", "year": 2024, "duration": "2:12"}, {"name": "POPPIN'", "short": "POPPIN'", "type": "Single", "plays": 10225, "image": "assets/poppin.png", "url": "https://open.spotify.com/track/6hpKFiI9m6sE5471YOM452", "year": 2024, "duration": "2:57"}, {"name": "WACKADOODLE (FREESTYLE)", "short": "WACKADOODLE", "type": "Freestyle", "plays": 4642, "image": "https://i.scdn.co/image/ab67616d0000b2737fd7a1e350ebe01f9d419f1b", "url": "https://open.spotify.com/track/2bpx1eCOoAyDQrePxjbEag", "year": 2024, "duration": "2:00"}, {"name": "DO IT!", "short": "DO IT!", "type": "Single", "plays": 7429, "image": "https://i.scdn.co/image/ab67616d0000b273a3f356b76bac3ec5b8be13e7", "url": "https://open.spotify.com/track/56ly5ESfY2aAiOrTOSxRiK", "year": 2024, "duration": "2:17", "date": "Nov 1, 2025"}, {"name": "TO THE TOP", "short": "TO THE TOP", "type": "Feature \u00b7 Baby Rouge & JAYCIE J", "plays": 3984, "image": "assets/tothetop.jpg", "url": "https://open.spotify.com/track/7KzsHFtmjcIwoLEee0hquQ", "year": 2026, "duration": "2:47", "date": "Apr 3, 2026"}];
 const format=n=>n.toLocaleString('en-US');
@@ -14,9 +14,21 @@ const mapEl=document.querySelector('#atlasMap'),index=document.querySelector('#v
 let selected=10,region='us',atlas=null,markers=[],venuePopup=null;
 const florida=venues.map((v,i)=>i).filter(i=>i<=10||i>=14);
 function boundsOf(ids){const b=new maplibregl.LngLatBounds();ids.forEach(i=>b.extend([venues[i].lng,venues[i].lat]));return b}
+let atlasLoading=false;
+function loadAtlasLibrary(){
+  if(atlasLoading||window.maplibregl)return;
+  atlasLoading=true;
+  if(!document.querySelector('link[href*="maplibre-gl.css"]')){
+    const css=document.createElement('link');css.rel='stylesheet';css.href='https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css';css.onload=()=>{if(atlas)atlas.resize()};document.head.append(css);
+  }
+  const script=document.createElement('script');script.src='https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js';script.async=true;
+  script.onload=()=>{atlasLoading=false;if(current==='stages'){renderPins();if(region!=='us')setRegion(region)}};
+  script.onerror=()=>{atlasLoading=false;script.remove();const hint=document.querySelector('#atlasHint');if(hint)hint.textContent='Map temporarily unavailable. Open the venue directory to explore performances.'};
+  document.head.append(script);
+}
 function initAtlas(){
   if(atlas){atlas.resize();return}
-  if(!window.maplibregl)return;
+  if(!window.maplibregl){loadAtlasLibrary();return;}
   atlas=new maplibregl.Map({container:'atlasMap',style:{version:8,sources:{osm:{type:'raster',tiles:['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],tileSize:256,attribution:'© OpenStreetMap contributors'}},layers:[{id:'osm',type:'raster',source:'osm',paint:{'raster-saturation':-0.55,'raster-contrast':0.08,'raster-brightness-min':0.12}}]},center:[-86,31],zoom:3.6,attributionControl:{compact:true}});
   atlas.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');
   atlas.scrollZoom.enable();
@@ -201,4 +213,9 @@ function startDossierPreview(index){if(!listenPanel)return;if(previewTrack===ind
 function loadDossierSpotifyApi(){if(document.querySelector('#dossierSpotifyApi'))return;const s=document.createElement('script');s.id='dossierSpotifyApi';s.src='https://open.spotify.com/embed/iframe-api/v1';s.async=true;s.onerror=()=>{s.remove();if(!listenPanel.hidden){setDossierFallback(true);listenStatus.textContent='Spotify preview unavailable in this browser.';const link=document.createElement('a');link.href=records[previewTrack].url;link.target='_blank';link.rel='noopener';link.textContent='Open in Spotify ↗';listenEmbed.replaceChildren(link)}};document.body.append(s)}
 document.querySelectorAll('.dossier-disc,.dossier-preview-control').forEach(control=>control.onclick=()=>{if(previewController&&previewTrack===dossierSelected){try{previewController.togglePlay()}catch(e){}}else startDossierPreview(dossierSelected)});
 document.querySelector('#dossierListenClose').onclick=stopDossierPreview;
+// Initial route is restored only after the local controls are ready.
+window.epkNavReady=true;
+if(new URLSearchParams(location.search).get('archive')!=='1')show(location.hash.slice(1)||'cover');
+
+// Warm up the existing preview API asynchronously, after navigation is ready.
 loadDossierSpotifyApi();
