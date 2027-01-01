@@ -1188,3 +1188,6 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 #venueOverlay .vmc-step{grid-column:1/-1;display:flex;justify-content:space-between;margin:0;padding:8px 12px;border-top:1px solid #8b795f55;background:#171310;border-radius:0 0 10px 10px}
 #venueOverlay .vmc-step button{min-width:48px;min-height:44px;flex:0 0 auto;display:grid;place-items:center;padding:0}
 @media(max-width:700px){#venueOverlay .venue-map-card{grid-template-columns:96px minmax(0,1fr)}#venueOverlay .venue-map-card>img{width:96px!important}#venueOverlay .vmc-body{padding:10px 22px 8px 12px}}
+
+/* Keep TAG’s complete landscape image in the square sleeve and thumbnail. */
+.dossier-disc>img[src$="/tag.jpg"],#dossierTimeline img[src$="/tag.jpg"],.record-cover[src$="/tag.jpg"]{object-fit:contain;background:#fff;object-position:center;}
