@@ -14,6 +14,19 @@
 .booking-dialog .booking-body{display:block}
 .booking-dialog .booking-details{padding:8px 0 0}
 .dossier-footline .dossier-site-link{font-size:.7rem;letter-spacing:.08em}
+
+/* Screening Room: contain the video and caption within the mobile viewport. */
+@media (max-width:650px){
+  #cinema .cinema-layout{display:flex;flex-direction:column;flex:0 0 auto;width:100%;max-width:100%;min-width:0;gap:16px;align-items:stretch}
+  #cinema .film-screen{display:block;flex:none;width:100%;max-width:100%;min-width:0;min-height:0;max-height:none;height:auto!important;aspect-ratio:16/9!important;overflow:hidden;box-shadow:0 5px 0 #7e6870}
+  #cinema .film-screen img{display:block;width:100%;height:100%;min-width:0;max-width:100%;object-fit:cover}
+  #cinema .film-caption{width:100%;min-width:0;max-width:100%;align-items:center;text-align:center;overflow-wrap:break-word}
+  #cinema .film-caption h3{max-width:100%}
+  #cinema .filmstrip{grid-template-columns:repeat(4,minmax(0,1fr));width:100%;max-width:100%;gap:8px;margin-top:20px;align-items:stretch}
+  #cinema .filmstrip button{min-width:0;width:100%;display:flex;flex-direction:column;align-items:stretch}
+  #cinema .filmstrip img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+  #cinema .filmstrip span{font-size:.60rem;overflow-wrap:break-word}
+}
 </style></head><body>
 <header class="masthead dossier-mast"><span class="dossier-edition">REPRESENTATION DOSSIER <span>2027</span></span><button class="dossier-return" data-show="cover" aria-label="Return to representation dossier"><span aria-hidden="true">×</span> DOSSIER</button><button type="button" class="booking" data-open-bookings aria-haspopup="dialog">BOOKINGS</button></header>
 <main id="spread">
