@@ -28,7 +28,7 @@ function initAtlas(){
     el.onclick=e=>{e.stopPropagation();selectVenue(i)};
     markers.push(new maplibregl.Marker({element:el}).setLngLat([v.lng,v.lat]).addTo(atlas));
   });
-  atlas.on('load',()=>{atlas.fitBounds([[-125,24],[-66,50]],{padding:24,duration:0})});
+  atlas.on('load',()=>{atlas.resize();atlas.fitBounds([[-125,24],[-66,50]],{padding:18,duration:0})});
 }
 function renderPins(){initAtlas();markers.forEach((m,i)=>m.getElement().classList.toggle('selected',i===selected))}
 function setRegion(next){

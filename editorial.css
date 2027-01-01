@@ -1191,3 +1191,14 @@ button.booking{background:transparent;border:0;border-bottom:1px solid var(--gol
 
 /* Keep TAG’s complete landscape image in the square sleeve and thumbnail. */
 .dossier-disc>img[src$="/tag.jpg"],#dossierTimeline img[src$="/tag.jpg"],.record-cover[src$="/tag.jpg"]{object-fit:contain;background:#fff;object-position:center;}
+
+/* Dec 31 fixes: hero, map, cinema, typography */
+.collage-world-center{background-image:url("assets/live-cover.jpg");background-size:cover;background-position:center 24%}
+.collage-exposure{opacity:1!important}
+.reel-frame-image{width:100%;height:100%;object-fit:cover;object-position:center 24%}
+#atlasMap{height:min(52dvh,520px)!important;min-height:340px}
+.venue-pin{width:28px!important;height:28px!important}
+#cinema .film-screen{aspect-ratio:16/9!important;height:auto!important;max-height:56dvh}
+#cinema .film-screen img{width:100%;height:100%;object-fit:cover}
+#cover .dossier-press-preview>img:nth-child(2){object-fit:contain!important;background:#fff}
+.dossier-track-name,#dossierTrackName{white-space:nowrap;overflow-wrap:normal;word-break:normal;font-size:clamp(20px,6vw,34px)}
