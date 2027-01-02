@@ -119,7 +119,7 @@
 #artist .artist-market .dossier-link{font-size:.65rem;line-height:1.35;color:var(--gold);margin-top:4px}
 #artist .collab-proof .artist-market-date{color:var(--dim);font-size:.62rem}
 @media(max-width:650px){#artist .artist-market strong{font-size:clamp(31px,9vw,56px)}#artist .artist-market-secondary strong{font-size:clamp(29px,8vw,45px)}#artist .artist-market>div{padding-block:12px}#artist .artist-bio .artist-manifesto{font-size:clamp(19px,5.3vw,25px)}}
-</style></head><body>
+</style><style>.dossier-footline{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.dossier-footline .dossier-link,.dossier-footline button,.dossier-footline a{font-size:.72rem!important;letter-spacing:.14em!important;line-height:1!important;text-transform:uppercase}.film-screen{aspect-ratio:16/9;width:100%}.cinema .filmstrip button img{width:100%}</style></head><body>
 <header class="masthead dossier-mast"><span class="dossier-edition">EPK <span>2027</span></span><button class="dossier-return" data-show="cover" aria-label="Return to EPK"><span aria-hidden="true">×</span> EPK</button></header>
 <main id="spread">
 <section class="page cover dossier" id="cover" aria-labelledby="cover-title">
@@ -207,7 +207,7 @@
 </section>
 <section class="page cinema" id="cinema" aria-labelledby="cinema-title" hidden>
  <div class="spread-heading"><h2 id="cinema-title">SCREENING ROOM</h2><span class="eyebrow">MUSIC VIDEOS / LIVE</span></div>
- <div class="cinema-layout"><a class="film-screen" id="filmLink" href="https://www.youtube.com/watch?v=wotiMMckDBc" target="_blank" rel="noopener"><img id="filmImage" src="https://i.ytimg.com/vi/wotiMMckDBc/mqdefault.jpg" alt="Illusions official music video"></a><div class="film-caption"><p class="eyebrow" id="filmType">OFFICIAL MUSIC VIDEO</p><h3 id="filmTitle">ILLUSIONS</h3><p id="filmDesc">Music and visual storytelling.</p><a id="filmWatch" href="https://www.youtube.com/watch?v=wotiMMckDBc" class="paper-button" target="_blank" rel="noopener">WATCH ON YOUTUBE</a></div></div>
+ <div class="cinema-layout"><div class="film-screen" id="filmLink"><iframe id="filmPlayer" src="https://www.youtube-nocookie.com/embed/wotiMMckDBc?rel=0&playsinline=1" title="Illusions official music video" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:0;display:block"></iframe></div><div class="film-caption"><p class="eyebrow" id="filmType">OFFICIAL MUSIC VIDEO</p><h3 id="filmTitle">ILLUSIONS</h3><p id="filmDesc">Music and visual storytelling.</p><a id="filmWatch" href="https://www.youtube.com/watch?v=wotiMMckDBc" class="paper-button" target="_blank" rel="noopener">OPEN ON YOUTUBE</a></div></div>
  <div class="filmstrip"><button data-film="2" class="selected"><img src="https://i.ytimg.com/vi/wotiMMckDBc/mqdefault.jpg" alt=""><span>ILLUSIONS · MUSIC VIDEO</span></button><button data-film="0"><img src="https://i.ytimg.com/vi/a-PE-GKEnu8/mqdefault.jpg" alt=""><span>PERFORMANCE REEL</span></button><button data-film="1"><img src="https://i.ytimg.com/vi/SWoy96pXkfw/mqdefault.jpg" alt=""><span>DO IT! · LIVE AT LITFEST</span></button><button data-film="3"><img src="https://i.ytimg.com/vi/Ohjk0VPSiXU/mqdefault.jpg" alt=""><span>I LIKE MONEY · ATLANTA</span></button></div>
 </section>
 <section class="page press" id="press" data-panel="clippings" aria-labelledby="press-title" hidden>
@@ -298,4 +298,4 @@ function syncPause(){root.classList.toggle('spectrum-paused',stopped);pause.setA
 pause.addEventListener('click',()=>{stopped=!stopped;syncPause()});syncPause();updateSelection();
 new MutationObserver(updateSelection).observe(chart,{attributes:true,subtree:true,attributeFilter:['class']});new MutationObserver(revealTotal).observe(page,{attributes:true,attributeFilter:['hidden','data-panel']});revealTotal();
 })();
-</script></body></html>
+</script><script>/*swapFilm*/document.querySelectorAll('[data-film]').forEach(function(b){b.addEventListener('click',function(){var img=b.querySelector('img');var m=img&&img.src.match(/vi\/([^/]+)\//);var pl=document.getElementById('filmPlayer');if(m&&pl)pl.src='https://www.youtube-nocookie.com/embed/'+m[1]+'?rel=0&playsinline=1&autoplay=1';})});</script></body></html>
