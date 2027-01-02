@@ -133,9 +133,21 @@
 #press .press-bottom-row .press-media{width:100%;height:auto;aspect-ratio:1022/640;display:block;overflow:hidden;background:#fff}
 #press .press-bottom-row .press-video-frame{width:100%;height:100%;max-width:none;aspect-ratio:auto;overflow:hidden}
 #press .press-bottom-row .press-video-frame img{width:125.25%;height:100%;max-width:none;margin-left:-10.18%;object-fit:fill;display:block}
-#press .press-bottom-row .press-award .press-media img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;object-position:center}
+#press .press-bottom-row .press-award .press-media{position:relative;isolation:isolate;background:#171114}
+#press .press-bottom-row .press-award .press-media::before{content:"";position:absolute;inset:-16px;background:url("assets/golden-gram-2023.jpg") center/cover no-repeat;filter:blur(16px) brightness(.58) saturate(.82);z-index:0}
+#press .press-bottom-row .press-award .press-media img{position:relative;z-index:1;display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;object-position:center}
 #press .press-bottom-row .press-entry-copy{flex:1;min-width:0}
 #press .press-bottom-row .press-link{margin-top:auto}
+</style><style id="mobile-photo-reel-safe-frame">
+@media(max-width:650px){
+  #cover .dossier-hero .dossier-portrait{grid-template-rows:minmax(0,1fr) auto}
+  #cover #livingCollage{min-height:0;overflow:hidden}
+  #cover #livingCollage #dossierHeroImage{background-image:none!important}
+  #cover #livingCollage #heroStatic,#cover #livingCollage .reel-frame-image{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important}
+  #cover #livingCollage .reel-exposure.reel-forward.visible{animation:mobile-reel-safe-drift 3.3s ease-out both}
+  @keyframes mobile-reel-safe-drift{from{transform:scale(.98)}to{transform:scale(1)}}
+}
+@media(max-width:650px) and (prefers-reduced-motion:reduce){#cover #livingCollage .reel-exposure.reel-forward.visible{animation:none!important}}
 </style></head><body>
 <header class="masthead dossier-mast"><span class="dossier-edition">EPK <span>2027</span></span><button class="dossier-return" data-show="cover" aria-label="Return to EPK"><span aria-hidden="true">×</span> EPK</button><span class="masthead-links" style="margin-left:auto;display:flex;gap:16px;align-items:center"><button type="button" data-open-bookings onclick="document.getElementById('bookingDialog').showModal()" style="background:none;border:0;color:rgba(216,190,140,.75);font:600 .62rem sans-serif;letter-spacing:.18em">BOOKINGS</button><a href="https://thejaycie.com/" target="_blank" rel="noopener" style="color:rgba(216,190,140,.75);font:600 .62rem sans-serif;letter-spacing:.18em;text-decoration:none">THEJAYCIE.COM</a></span></header>
 <main id="spread">
