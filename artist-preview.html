@@ -142,10 +142,12 @@
 @media(max-width:650px){
   #cover .dossier-hero .dossier-portrait{grid-template-rows:minmax(0,1fr) auto}
   #cover #livingCollage{min-height:0;overflow:hidden}
+  #cover #livingCollage::before{display:none!important}
   #cover #livingCollage #dossierHeroImage{background-image:none!important}
-  #cover #livingCollage #heroStatic,#cover #livingCollage .reel-frame-image{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important}
+  #cover #livingCollage #heroStatic,#cover #livingCollage .reel-frame-image{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center top!important}
   #cover #livingCollage .reel-exposure.reel-forward.visible{animation:mobile-reel-safe-drift 3.3s ease-out both}
-  @keyframes mobile-reel-safe-drift{from{transform:scale(.98)}to{transform:scale(1)}}
+  #cover #livingCollage .reel-exposure.reel-forward{transform-origin:center top}
+  @keyframes mobile-reel-safe-drift{from{transform:scale(1)}to{transform:scale(1.012)}}
 }
 @media(max-width:650px) and (prefers-reduced-motion:reduce){#cover #livingCollage .reel-exposure.reel-forward.visible{animation:none!important}}
 </style></head><body>
