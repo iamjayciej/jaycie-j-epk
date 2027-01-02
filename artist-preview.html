@@ -144,12 +144,10 @@
   #cover #livingCollage{min-height:0;overflow:hidden}
   #cover #livingCollage::before{display:none!important}
   #cover #livingCollage #dossierHeroImage{background-image:none!important}
-  #cover #livingCollage #heroStatic,#cover #livingCollage .reel-frame-image{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center top!important}
-  #cover #livingCollage .reel-exposure.reel-forward.visible{animation:mobile-reel-safe-drift 3.3s ease-out both}
-  #cover #livingCollage .reel-exposure.reel-forward{transform-origin:center top}
-  @keyframes mobile-reel-safe-drift{from{transform:scale(1)}to{transform:scale(1.012)}}
+  #cover #livingCollage #heroStatic,#cover #livingCollage .reel-frame-image{width:100%!important;height:100%!important;object-fit:cover!important}
+  #cover #livingCollage [data-photo="era-tag"] .reel-frame-image{object-position:50% 12%!important}
+  #cover #livingCollage [data-photo="epk-playful"] .reel-frame-image{object-position:50% 23%!important}
 }
-@media(max-width:650px) and (prefers-reduced-motion:reduce){#cover #livingCollage .reel-exposure.reel-forward.visible{animation:none!important}}
 </style></head><body>
 <header class="masthead dossier-mast"><span class="dossier-edition">EPK <span>2027</span></span><button class="dossier-return" data-show="cover" aria-label="Return to EPK"><span aria-hidden="true">×</span> EPK</button><span class="masthead-links" style="margin-left:auto;display:flex;gap:16px;align-items:center"><button type="button" data-open-bookings onclick="document.getElementById('bookingDialog').showModal()" style="background:none;border:0;color:rgba(216,190,140,.75);font:600 .62rem sans-serif;letter-spacing:.18em">BOOKINGS</button><a href="https://thejaycie.com/" target="_blank" rel="noopener" style="color:rgba(216,190,140,.75);font:600 .62rem sans-serif;letter-spacing:.18em;text-decoration:none">THEJAYCIE.COM</a></span></header>
 <main id="spread">
