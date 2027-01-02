@@ -196,7 +196,7 @@ const bookingDialog=document.querySelector('#bookingDialog');
 const bookingEmail=document.querySelector('#bookingEmail');
 const bookingStatus=document.querySelector('#bookingStatus');
 document.querySelectorAll('[data-open-bookings]').forEach(button=>button.addEventListener('click',()=>{bookingStatus.textContent='';if(!bookingDialog.open)bookingDialog.showModal()}));
-document.querySelector('#copyBookingEmail').addEventListener('click',async()=>{try{if(!navigator.clipboard)throw Error('Clipboard unavailable');await navigator.clipboard.writeText(bookingEmail.value);bookingStatus.textContent='Email copied.'}catch{bookingEmail.focus();bookingEmail.select();bookingEmail.setSelectionRange(0,bookingEmail.value.length);try{if(document.execCommand('copy')){bookingStatus.textContent='Email copied.';return}}catch{}bookingStatus.textContent='Email selected. Use Copy to save it.'}});
+document.querySelector('#copyBookingEmail')?.addEventListener('click',async()=>{try{if(!navigator.clipboard)throw Error('Clipboard unavailable');await navigator.clipboard.writeText(bookingEmail.value);bookingStatus.textContent='Email copied.'}catch{bookingEmail.focus();bookingEmail.select();bookingEmail.setSelectionRange(0,bookingEmail.value.length);try{if(document.execCommand('copy')){bookingStatus.textContent='Email copied.';return}}catch{}bookingStatus.textContent='Email selected. Use Copy to save it.'}});
 
 // The existing Habitat Spotify preview workflow, kept in the main feed.
 // Playback starts only after an explicit visitor tap.
