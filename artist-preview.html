@@ -179,37 +179,9 @@
  </div>
 </section>
 <section class="page artist" id="artist" aria-labelledby="artist-title" hidden style="padding:0">
- <div style="display:flex;gap:18px;justify-content:center;padding:12px;background:#000">
-  <button id="tabArtist" aria-pressed="true" style="background:none;border:0;border-bottom:2px solid var(--gold);color:var(--off);letter-spacing:.14em;font:700 .72rem sans-serif;padding:6px 2px">THE ARTIST</button>
-  <button id="tabImpact" aria-pressed="false" style="background:none;border:0;border-bottom:2px solid transparent;color:var(--dim);letter-spacing:.14em;font:700 .72rem sans-serif;padding:6px 2px">REACH &amp; IMPACT</button>
- </div>
  <h2 id="artist-title" style="position:absolute;left:-9999px">THE ARTIST</h2>
- <iframe id="artistFrame" title="The Artist interactive profile" src="https://iamjayciej.github.io/THE-HABITAT/artist-profile/" style="display:block;width:100%;height:calc(100dvh - 104px);border:0;background:#000"></iframe>
- <div id="impactView" hidden style="max-width:920px;margin:0 auto;padding:24px 20px 60px"><div class="artist-stats">
-   <div class="impact-title"><h3>REACH &amp; IMPACT</h3></div>
-   <div class="artist-market" aria-label="Reported artist reach and performance snapshots">
-    <div class="artist-market-primary"><span class="artist-market-label">SPOTIFY · CATALOG</span><strong id="impactStreams">97,093</strong><span class="artist-market-detail">Reported streams · 9 documented tracks</span><span class="artist-market-date">DEC 30–31, 2026</span><a href="#records" data-show="records" class="dossier-link">TRACK ANALYTICS ↗</a></div>
-    <div class="artist-market-primary"><span class="artist-market-label">YOUTUBE · VIDEO REACH</span><strong>637K</strong><span class="artist-market-detail">Views on one Short</span><span class="artist-market-date">HISTORICAL CHANNEL SCREENSHOT</span></div>
-    <div class="artist-market-secondary"><span class="artist-market-label">INSTAGRAM</span><strong>9,000</strong><span class="artist-market-detail">Followers</span><span class="artist-market-date">JAN 1, 2027 · REPORTED</span></div>
-    <div class="artist-market-secondary"><span class="artist-market-label">LIVE PERFORMANCE</span><strong>18</strong><span class="artist-market-detail">Documented venues</span><a href="#stages" data-show="stages" class="dossier-link">PERFORMANCE ATLAS ↗</a></div>
-   </div>
-   <div class="collab-proof"><img src="assets/tothetop.jpg" alt="FOCUS cover"><div><strong>TO THE TOP</strong><span>Baby Rouge × JAYCIE J</span><span>#7 on Baby Rouge's Spotify Popular list · 3,984 streams</span><span class="artist-market-date">DEC 31, 2026</span></div></div>
-   <details class="audience-snapshot"><summary>Audience snapshots <span>HISTORICAL DATA</span></summary><div class="audience-data">
-    <div class="audience-platform"><h3>SPOTIFY · HISTORICAL SNAPSHOT</h3><dl><div><dt>Monthly listeners</dt><dd>5,004</dd></div></dl><button id="historicSpotifyProof" class="dossier-link">VIEW SCREENSHOT</button></div>
-    <div class="audience-platform"><h3>SPOTIFY · DEC 30, 2026</h3><dl><div><dt>Monthly listeners</dt><dd>45</dd></div></dl></div>
-    <div class="audience-platform"><h3>INSTAGRAM · DEC 30, 2026</h3><dl><div><dt>Followers</dt><dd>9.8K</dd></div><div><dt>30-day views</dt><dd>1.7K</dd></div><div><dt>Published posts</dt><dd>132</dd></div><div><dt>Following</dt><dd>940</dd></div></dl></div>
-   </div><small>Figures represent separate point-in-time snapshots and should not be interpreted as a continuous trend.</small></details>
-   <small>Reported platform and career data. Not a live feed.</small>
-  </div>
- </div>
- <script>
-  var ta=document.getElementById('tabArtist'),ti=document.getElementById('tabImpact'),fr=document.getElementById('artistFrame'),iv=document.getElementById('impactView');
-  function showArtist(){fr.hidden=false;iv.hidden=true;ta.setAttribute('aria-pressed','true');ti.setAttribute('aria-pressed','false');ta.style.borderBottomColor='var(--gold)';ti.style.borderBottomColor='transparent';}
-  function showImpact(){fr.hidden=true;iv.hidden=false;ti.setAttribute('aria-pressed','true');ta.setAttribute('aria-pressed','false');ti.style.borderBottomColor='var(--gold)';ta.style.borderBottomColor='transparent';}
-  ta.onclick=showArtist;ti.onclick=showImpact;
-  document.querySelectorAll('[data-open-impact]').forEach(function(b){b.addEventListener('click',function(){setTimeout(showImpact,50)})});
- </script>
-</section>
+ <iframe id="artistFrame" title="The Artist interactive profile" src="https://iamjayciej.github.io/THE-HABITAT/artist-profile/" style="display:block;width:100%;height:calc(100dvh - 52px);border:0;background:#000"></iframe>
+ </section>
 <section class="page records" id="records" aria-labelledby="records-title" hidden>
  <div class="spread-heading"><h2 id="records-title">THE RECORDS</h2><a class="textlink" href="https://open.spotify.com/artist/6cF5WKpdlgt1ABI1QcAy2D" target="_blank" rel="noopener">FULL DISCOGRAPHY</a></div>
  <div class="record-mobile-tabs mobile-tabs" role="group" aria-label="Music views"><button data-record-view="detail" aria-pressed="true">RELEASE DETAILS</button><button data-record-view="chart" aria-pressed="false">STREAM ANALYTICS</button></div>
