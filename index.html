@@ -104,6 +104,21 @@
 @media(max-width:650px){#records:not([data-panel=chart]) .record-layout{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)}}
 @media(max-width:350px){#catalogSpectrum #recordChart .stream-title{font-size:.55rem;letter-spacing:-.025em}#catalogSpectrum #recordChart .stream-row{padding-inline:4px}#catalogSpectrum #catalogTotal{font-size:48px}#catalogSpectrum .spectrum-snapshot{font-size:.61rem}#spectrumTrackTitle{font-size:.52rem}}
 @media(prefers-reduced-motion:reduce){#catalogSpectrum .spectrum-tape{animation:none!important}#catalogSpectrum .spectrum-digit .spectrum-arrive{animation:none!important}}
+</style><style id="artist-profile-reach-style">
+#artist .artist-bio .artist-manifesto{font:italic clamp(19px,2.2vw,30px)/1.22 Georgia,serif;color:var(--gold);letter-spacing:-.025em}
+#artist .artist-market{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:15px;border-top:1px solid #8b7656;border-bottom:1px solid #8b7656;gap:0}
+#artist .artist-market>div{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:13px 10px 13px 0;border-bottom:1px solid #6e6156}
+#artist .artist-market>div:nth-child(even){padding-left:12px;border-left:1px solid #6e6156}
+#artist .artist-market>div:nth-child(n+3){border-bottom:0}
+#artist .artist-market-label{font-size:.67rem;font-weight:700;letter-spacing:.09em;color:var(--gold);line-height:1.3}
+#artist .artist-market strong{font:700 clamp(31px,4.8vw,68px)/.95 Display,Impact,sans-serif;color:var(--off);font-variant-numeric:tabular-nums;white-space:nowrap}
+#artist .artist-market-primary:first-child strong{color:var(--gold)}
+#artist .artist-market-secondary strong{font-size:clamp(29px,3.8vw,48px)}
+#artist .artist-market-detail{color:var(--off);font-size:.8rem;line-height:1.32}
+#artist .artist-market-date{font-size:.61rem;color:var(--dim);letter-spacing:.06em;line-height:1.35}
+#artist .artist-market .dossier-link{font-size:.65rem;line-height:1.35;color:var(--gold);margin-top:4px}
+#artist .collab-proof .artist-market-date{color:var(--dim);font-size:.62rem}
+@media(max-width:650px){#artist .artist-market strong{font-size:clamp(31px,9vw,56px)}#artist .artist-market-secondary strong{font-size:clamp(29px,8vw,45px)}#artist .artist-market>div{padding-block:12px}#artist .artist-bio .artist-manifesto{font-size:clamp(19px,5.3vw,25px)}}
 </style></head><body>
 <header class="masthead dossier-mast"><span class="dossier-edition">REPRESENTATION DOSSIER <span>2027</span></span><button class="dossier-return" data-show="cover" aria-label="Return to representation dossier"><span aria-hidden="true">×</span> DOSSIER</button><button type="button" class="booking" data-open-bookings aria-haspopup="dialog">BOOKINGS</button></header>
 <main id="spread">
@@ -178,21 +193,27 @@
   <div class="artist-tabs mobile-tabs" role="group" aria-label="Artist information"><button data-artist-view="bio" aria-pressed="true">THE ARTIST</button><button data-artist-view="stats" aria-pressed="false">REACH &amp; IMPACT</button></div>
   <h2 id="artist-title">ARTIST SOCIALITE</h2>
   <div class="artist-bio">
-   <p>JAYCIE J is a rapper, singer, songwriter and live performer. Moving between Southern rap, pop and electronic music, she builds a visual world around the records — each release a different expression of the same artist.</p>
+   <p>JAYCIE J is a rapper, singer and songwriter from Houma, Louisiana, but knowing that only gets you so far.</p>
+   <p class="artist-manifesto">Her music has little interest in deciding which version of her gets the microphone. What matters more is what happens when all of it belongs to the same person.</p>
    <p class="bio-roots-desktop">Her musical foundations were laid in a Baptist church choir, yet her debut found a second life in electronic music, and her first feature ventured into pop. Southern by nature and drawn to the spectacle, she makes music that turns a room into a show.</p><details class="bio-roots-mobile"><summary>Musical roots &amp; sound</summary><p>Her musical foundations were laid in a Baptist church choir, yet her debut found a second life in electronic music, and her first feature ventured into pop. Southern by nature and drawn to the spectacle, she makes music that turns a room into a show.</p></details>
    <div class="artist-proof"><a href="#stages" data-show="stages"><strong>18</strong><span>Live venues</span></a><a href="#records" data-show="records"><strong>9</strong><span>Releases & features</span></a><a href="#press" data-show="press"><strong>2023</strong><span>Golden Gram nominee</span></a></div>
    <div class="artist-credits"><span>LitFest Jacksonville</span><span>Opened for Bri Biase</span><span>Voyage Miami</span><span>Pixel Cinema</span></div>
   </div>
   <div class="artist-stats">
-   <div class="impact-title"><h3>REACH &amp; IMPACT</h3><p>Audience snapshots and career milestones.</p></div>
-   <span id="impactStreams" hidden aria-hidden="true"></span><div class="impact-hero"><strong>637K</strong><span>Views on one YouTube Short · recorded screenshot</span></div>
-   <div class="impact-pair"><div><strong>9.8K</strong><span>Instagram followers · Dec 30, 2026, pre-cleanup</span></div><div><strong>18</strong><span>Live performance venues</span></div></div>
-   <div class="collab-proof"><img src="assets/tothetop.jpg" alt="FOCUS cover"><div><strong>TO THE TOP</strong><span>Baby Rouge × JAYCIE J</span><span>#7 on Baby Rouge's Spotify Popular list · 3,984 streams</span></div></div>
-   <details class="audience-snapshot"><summary>Audience snapshot <span>DEC 30, 2026</span></summary><div class="audience-data">
-    <div class="audience-platform"><h3>SPOTIFY · HISTORICAL SNAPSHOT</h3><dl><div><dt>Monthly listeners</dt><dd>5,004</dd></div></dl><button id="historicSpotifyProof" class="dossier-link">VIEW SCREENSHOT</button></div><div class="audience-platform"><h3>INSTAGRAM</h3><dl><div><dt>Followers</dt><dd>9.8K</dd></div><div><dt>30-day views</dt><dd>1.7K</dd></div><div><dt>Published posts</dt><dd>132</dd></div><div><dt>Following</dt><dd>940</dd></div></dl></div>
-    <div class="audience-platform"><h3>SPOTIFY</h3><dl><div><dt>Monthly listeners</dt><dd>45</dd></div></dl></div>
-   </div><small>Instagram was recorded before the ongoing audience cleanup. These are point-in-time measures, not career totals or evidence of a change in audience interest.</small></details>
-   <small>Baby Rouge ranking recorded Dec 31, 2026. YouTube figure from supplied channel screenshot. These are reported snapshots, not a live feed. <a href="#records" data-show="records" class="dossier-link">CATALOG ANALYTICS ↗</a></small>
+   <div class="impact-title"><h3>REACH &amp; IMPACT</h3></div>
+   <div class="artist-market" aria-label="Reported artist reach and performance snapshots">
+    <div class="artist-market-primary"><span class="artist-market-label">SPOTIFY · CATALOG</span><strong id="impactStreams">97,093</strong><span class="artist-market-detail">Reported streams · 9 documented tracks</span><span class="artist-market-date">DEC 30–31, 2026</span><a href="#records" data-show="records" class="dossier-link">TRACK ANALYTICS ↗</a></div>
+    <div class="artist-market-primary"><span class="artist-market-label">YOUTUBE · VIDEO REACH</span><strong>637K</strong><span class="artist-market-detail">Views on one Short</span><span class="artist-market-date">HISTORICAL CHANNEL SCREENSHOT</span></div>
+    <div class="artist-market-secondary"><span class="artist-market-label">INSTAGRAM</span><strong>9,000</strong><span class="artist-market-detail">Followers</span><span class="artist-market-date">JAN 1, 2027 · REPORTED</span></div>
+    <div class="artist-market-secondary"><span class="artist-market-label">LIVE PERFORMANCE</span><strong>18</strong><span class="artist-market-detail">Documented venues</span><a href="#stages" data-show="stages" class="dossier-link">PERFORMANCE ATLAS ↗</a></div>
+   </div>
+   <div class="collab-proof"><img src="assets/tothetop.jpg" alt="FOCUS cover"><div><strong>TO THE TOP</strong><span>Baby Rouge × JAYCIE J</span><span>#7 on Baby Rouge's Spotify Popular list · 3,984 streams</span><span class="artist-market-date">DEC 31, 2026</span></div></div>
+   <details class="audience-snapshot"><summary>Audience snapshots <span>HISTORICAL DATA</span></summary><div class="audience-data">
+    <div class="audience-platform"><h3>SPOTIFY · HISTORICAL SNAPSHOT</h3><dl><div><dt>Monthly listeners</dt><dd>5,004</dd></div></dl><button id="historicSpotifyProof" class="dossier-link">VIEW SCREENSHOT</button></div>
+    <div class="audience-platform"><h3>SPOTIFY · DEC 30, 2026</h3><dl><div><dt>Monthly listeners</dt><dd>45</dd></div></dl></div>
+    <div class="audience-platform"><h3>INSTAGRAM · DEC 30, 2026</h3><dl><div><dt>Followers</dt><dd>9.8K</dd></div><div><dt>30-day views</dt><dd>1.7K</dd></div><div><dt>Published posts</dt><dd>132</dd></div><div><dt>Following</dt><dd>940</dd></div></dl></div>
+   </div><small>Figures represent separate point-in-time snapshots and should not be interpreted as a continuous trend.</small></details>
+   <small>Reported platform and career data. Not a live feed.</small>
   </div>
  </div>
 </section>
