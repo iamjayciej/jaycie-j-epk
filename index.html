@@ -1,5 +1,20 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#111010"><title>JAYCIE J — EPK</title><link rel="stylesheet" href="editorial.css?v=984"><style>.custom-disc-art{background-size:100% 100%!important;background-position:center!important;background-repeat:no-repeat!important;clip-path:circle(49.5%);border-radius:50%;box-shadow:none!important;border:0!important}.custom-disc-art:after,.custom-disc-art>.cd-hole{display:none!important}.records .cd.custom-disc-art{animation:dossier-spin 10s linear infinite}@media(prefers-reduced-motion:reduce){.records .cd.custom-disc-art{animation:none!important}}</style><style>
 /* Final presentation: no mattes on the press tile, no overlays on video stills. */
+/* Press follows the same ink, cream and gold palette as the rest of the EPK. */
+#press{background:var(--black);color:var(--off)}
+#press .spread-heading{border-bottom:1px solid var(--line)}
+#press .spread-heading h2{color:var(--off);font-size:clamp(38px,6.8vw,90px);line-height:.9}
+#press .press-switch button{color:var(--dim);border-color:var(--line)}
+#press .press-switch button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+#press .press-entry{color:var(--off);border-color:var(--line)}
+#press .press-entry h3,#press .press-statement blockquote{color:var(--off)}
+#press .press-kicker,#press .press-link,#press .press-entry:hover .press-link,#press .press-statement figcaption,#press .press-statement figcaption strong,#press .press-recognition p,#press .press-contact nav,#press .press-contact .booking-contact-link{color:var(--gold)}
+#press .press-kicker span{color:var(--dim)}
+#press .press-recognition{border-color:var(--line)}
+#press .press-interview .press-video-frame{background:transparent;overflow:hidden}
+#press .press-interview .press-video-frame img{object-fit:cover;object-position:center;transform:scale(1.18);transform-origin:center}
+#cover .dossier-press-preview>img:nth-child(2){object-fit:cover;object-position:center;background:transparent}
+@media(max-width:700px){#press .spread-heading h2{font-size:clamp(32px,8vw,52px)}}
 #cover .dossier-press-preview{gap:2px;padding:0;background:transparent;grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr)}
 #cover .dossier-press-preview>img{width:100%;height:100%;object-fit:cover;background:transparent}
 #cover .dossier-press-preview>img:first-child{object-position:50% 36%}
@@ -169,15 +184,15 @@
    <div class="artist-credits"><span>LitFest Jacksonville</span><span>Opened for Bri Biase</span><span>Voyage Miami</span><span>Pixel Cinema</span></div>
   </div>
   <div class="artist-stats">
-   <div class="impact-title"><h3>THE BODY OF WORK</h3><p>Career milestones across music, visuals and live stages.</p></div>
-   <div class="impact-hero"><strong id="impactStreams">97,093</strong><span>Spotify streams across 9 documented tracks</span><a href="#records" data-show="records">VIEW TRACK ANALYTICS</a></div>
-   <div class="impact-pair"><div><strong>637K</strong><span>Views on one YouTube Short</span></div><div><strong>18</strong><span>Live performance venues</span></div></div>
+   <div class="impact-title"><h3>REACH &amp; IMPACT</h3><p>Audience snapshots and career milestones.</p></div>
+   <div class="impact-hero"><strong>637K</strong><span>Views on one YouTube Short · recorded screenshot</span></div>
+   <div class="impact-pair"><div><strong>9.8K</strong><span>Instagram followers · Dec 30, 2026, pre-cleanup</span></div><div><strong>18</strong><span>Live performance venues</span></div></div>
    <div class="collab-proof"><img src="assets/tothetop.jpg" alt="FOCUS cover"><div><strong>TO THE TOP</strong><span>Baby Rouge × JAYCIE J</span><span>#7 on Baby Rouge's Spotify Popular list · 3,984 streams</span></div></div>
    <details class="audience-snapshot"><summary>Audience snapshot <span>DEC 30, 2026</span></summary><div class="audience-data">
     <div class="audience-platform"><h3>SPOTIFY · HISTORICAL SNAPSHOT</h3><dl><div><dt>Monthly listeners</dt><dd>5,004</dd></div></dl><button id="historicSpotifyProof" class="dossier-link">VIEW SCREENSHOT</button></div><div class="audience-platform"><h3>INSTAGRAM</h3><dl><div><dt>Followers</dt><dd>9.8K</dd></div><div><dt>30-day views</dt><dd>1.7K</dd></div><div><dt>Published posts</dt><dd>132</dd></div><div><dt>Following</dt><dd>940</dd></div></dl></div>
-    <div class="audience-platform"><h3>SPOTIFY</h3><dl><div><dt>Monthly listeners</dt><dd>45</dd></div><div><dt>Catalog tracks</dt><dd>9</dd></div><div><dt>Most-streamed track</dt><dd>31,860</dd></div></dl></div>
+    <div class="audience-platform"><h3>SPOTIFY</h3><dl><div><dt>Monthly listeners</dt><dd>45</dd></div></dl></div>
    </div><small>Instagram was recorded before the ongoing audience cleanup. These are point-in-time measures, not career totals or evidence of a change in audience interest.</small></details>
-   <small>Track counts: Dec 30–31, 2026; Baby Rouge ranking verified Dec 31. YouTube figure from supplied channel screenshot. Rankings and current metrics may change.</small>
+   <small>Baby Rouge ranking recorded Dec 31, 2026. YouTube figure from supplied channel screenshot. These are reported snapshots, not a live feed. <a href="#records" data-show="records" class="dossier-link">CATALOG ANALYTICS ↗</a></small>
   </div>
  </div>
 </section>
@@ -210,7 +225,7 @@
  <div class="filmstrip"><button data-film="2" class="selected"><img src="https://i.ytimg.com/vi/wotiMMckDBc/mqdefault.jpg" alt=""><span>ILLUSIONS · MUSIC VIDEO</span></button><button data-film="0"><img src="https://i.ytimg.com/vi/a-PE-GKEnu8/mqdefault.jpg" alt=""><span>PERFORMANCE REEL</span></button><button data-film="1"><img src="https://i.ytimg.com/vi/SWoy96pXkfw/mqdefault.jpg" alt=""><span>DO IT! · LIVE AT LITFEST</span></button><button data-film="3"><img src="https://i.ytimg.com/vi/Ohjk0VPSiXU/mqdefault.jpg" alt=""><span>I LIKE MONEY · ATLANTA</span></button></div>
 </section>
 <section class="page press" id="press" data-panel="clippings" aria-labelledby="press-title" hidden>
- <div class="spread-heading"><h2 id="press-title">PRESS</h2></div>
+ <div class="spread-heading"><h2 id="press-title">PRESS &amp; RECOGNITION</h2></div>
  <div class="press-switch" role="group" aria-label="Press archive views">
   <button type="button" data-press-view="clippings" aria-controls="press-clippings" aria-pressed="true">PRESS CLIPPINGS</button>
   <button type="button" data-press-view="testimonial" aria-controls="press-testimonial" aria-pressed="false">TESTIMONIAL / BOOKINGS</button>
