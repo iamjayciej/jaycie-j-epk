@@ -186,45 +186,10 @@
   </div>
  </div>
 </section>
-<section class="page artist" id="artist" aria-labelledby="artist-title" hidden>
- <div class="artist-side era-composition">
-   <div class="era-canvas" id="artistCollage" role="img" aria-label="A living composition of JAYCIE J's different visual worlds">
-    <div class="collage-world collage-world-a" aria-hidden="true"></div>
-    <div class="collage-world collage-world-b" aria-hidden="true"></div>
-    <div class="collage-world collage-world-c" aria-hidden="true"></div>
-    <div class="collage-world collage-world-d" aria-hidden="true"></div>
-    <div class="collage-world collage-world-center" aria-hidden="true"></div>
-   </div>
-   <button class="era-gallery-link" id="eraOpen" hidden>EXPLORE THE VISUAL ARCHIVE <span aria-hidden="true">＋</span></button>
- </div>
- <div class="artist-copy">
-  <div class="artist-tabs mobile-tabs" role="group" aria-label="Artist information"><button data-artist-view="bio" aria-pressed="true">THE ARTIST</button><button data-artist-view="stats" aria-pressed="false">REACH &amp; IMPACT</button></div>
-  <h2 id="artist-title">ARTIST SOCIALITE</h2>
-  <div class="artist-bio">
-   <p>JAYCIE J is a rapper, singer and songwriter from Houma, Louisiana, but knowing that only gets you so far.</p>
-   <p class="artist-manifesto">Her music has little interest in deciding which version of her gets the microphone. What matters more is what happens when all of it belongs to the same person.</p>
-   <p class="bio-roots-desktop">Her musical foundations were laid in a Baptist church choir, yet her debut found a second life in electronic music, and her first feature ventured into pop. Southern by nature and drawn to the spectacle, she makes music that turns a room into a show.</p><details class="bio-roots-mobile"><summary>Musical roots &amp; sound</summary><p>Her musical foundations were laid in a Baptist church choir, yet her debut found a second life in electronic music, and her first feature ventured into pop. Southern by nature and drawn to the spectacle, she makes music that turns a room into a show.</p></details>
-   <div class="artist-proof"><a href="#stages" data-show="stages"><strong>18</strong><span>Live venues</span></a><a href="#records" data-show="records"><strong>9</strong><span>Releases & features</span></a><a href="#press" data-show="press"><strong>2023</strong><span>Golden Gram nominee</span></a></div>
-   <div class="artist-credits"><span>LitFest Jacksonville</span><span>Opened for Bri Biase</span><span>Voyage Miami</span><span>Pixel Cinema</span></div>
-  </div>
-  <div class="artist-stats">
-   <div class="impact-title"><h3>REACH &amp; IMPACT</h3></div>
-   <div class="artist-market" aria-label="Reported artist reach and performance snapshots">
-    <div class="artist-market-primary"><span class="artist-market-label">SPOTIFY · CATALOG</span><strong id="impactStreams">97,093</strong><span class="artist-market-detail">Reported streams · 9 documented tracks</span><span class="artist-market-date">DEC 30–31, 2026</span><a href="#records" data-show="records" class="dossier-link">TRACK ANALYTICS <svg aria-hidden="true" width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" style="vertical-align:-1px"><path d="M2 10L10 2M4 2h6v6"/></svg></a></div>
-    <div class="artist-market-primary"><span class="artist-market-label">YOUTUBE · VIDEO REACH</span><strong>637K</strong><span class="artist-market-detail">Views on one Short</span><span class="artist-market-date">HISTORICAL CHANNEL SCREENSHOT</span></div>
-    <div class="artist-market-secondary"><span class="artist-market-label">INSTAGRAM</span><strong>9,000</strong><span class="artist-market-detail">Followers</span><span class="artist-market-date">JAN 1, 2027 · REPORTED</span></div>
-    <div class="artist-market-secondary"><span class="artist-market-label">LIVE PERFORMANCE</span><strong>18</strong><span class="artist-market-detail">Documented venues</span><a href="#stages" data-show="stages" class="dossier-link">PERFORMANCE ATLAS <svg aria-hidden="true" width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" style="vertical-align:-1px"><path d="M2 10L10 2M4 2h6v6"/></svg></a></div>
-   </div>
-   <div class="collab-proof"><img src="assets/tothetop.jpg" alt="FOCUS cover"><div><strong>TO THE TOP</strong><span>Baby Rouge × JAYCIE J</span><span>#7 on Baby Rouge's Spotify Popular list · 3,984 streams</span><span class="artist-market-date">DEC 31, 2026</span></div></div>
-   <details class="audience-snapshot"><summary>Audience snapshots <span>HISTORICAL DATA</span></summary><div class="audience-data">
-    <div class="audience-platform"><h3>SPOTIFY · HISTORICAL SNAPSHOT</h3><dl><div><dt>Monthly listeners</dt><dd>5,004</dd></div></dl><button id="historicSpotifyProof" class="dossier-link">VIEW SCREENSHOT</button></div>
-    <div class="audience-platform"><h3>SPOTIFY · DEC 30, 2026</h3><dl><div><dt>Monthly listeners</dt><dd>45</dd></div></dl></div>
-    <div class="audience-platform"><h3>INSTAGRAM · DEC 30, 2026</h3><dl><div><dt>Followers</dt><dd>9.8K</dd></div><div><dt>30-day views</dt><dd>1.7K</dd></div><div><dt>Published posts</dt><dd>132</dd></div><div><dt>Following</dt><dd>940</dd></div></dl></div>
-   </div><small>Figures represent separate point-in-time snapshots and should not be interpreted as a continuous trend.</small></details>
-   <small>Reported platform and career data. Not a live feed.</small>
-  </div>
- </div>
-</section>
+<section class="page artist" id="artist" aria-labelledby="artist-title" hidden style="padding:0">
+ <h2 id="artist-title" style="position:absolute;left:-9999px">THE ARTIST</h2>
+ <div hidden><span id="impactStreams"></span><button id="eraOpen"></button><button id="historicSpotifyProof"></button><div id="artistCollage"></div></div><iframe id="artistFrame" title="The Artist interactive profile" src="https://iamjayciej.github.io/THE-HABITAT/artist-profile/" style="display:block;width:100%;height:calc(100dvh - 52px);min-height:calc(100dvh - 52px);border:0;background:#000"></iframe>
+ </section>
 <section class="page records" id="records" aria-labelledby="records-title" hidden>
  <div class="spread-heading"><h2 id="records-title">THE RECORDS</h2><a class="textlink" href="https://open.spotify.com/artist/6cF5WKpdlgt1ABI1QcAy2D" target="_blank" rel="noopener">FULL DISCOGRAPHY</a></div>
  <div class="record-mobile-tabs mobile-tabs" role="group" aria-label="Music views"><button data-record-view="detail" aria-pressed="true">RELEASE DETAILS</button><button data-record-view="chart" aria-pressed="false">STREAM ANALYTICS</button></div>
@@ -264,6 +229,7 @@
    <div class="press-media"><img src="assets/voyage-article.jpg" alt="Original lead photograph from the VoyageMIA feature"></div>
    <div class="press-entry-copy"><span class="press-kicker">VOYAGEMIA <span>· OCT 10, 2024</span></span><h3>Meet Jaycie Jones of Miami</h3><span class="press-link">READ INTERVIEW <svg aria-hidden="true" width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" style="vertical-align:-1px"><path d="M2 10L10 2M4 2h6v6"/></svg></span></div>
   </a>
+  <figure style="grid-column:1/-1;margin:0;padding:28px 8px;border-top:1px solid rgba(216,190,140,.35);border-bottom:1px solid rgba(216,190,140,.35);text-align:center"><blockquote style="margin:0;font-family:Georgia,serif;font-size:clamp(1.5rem,5vw,2.4rem);line-height:1.25;color:#f2ead8">“Writing and performance is the only thing that truly makes me feel alive.”</blockquote><figcaption style="margin-top:12px;letter-spacing:.18em;font-size:.68rem;color:#c9a45c">JAYCIE J · VOYAGEMIA, 2024</figcaption></figure>
   <a class="press-entry press-interview" href="https://www.youtube.com/watch?v=0gVHbW2kBnM" target="_blank" rel="noopener">
    <div class="press-media"><div class="press-video-frame"><img src="https://i.ytimg.com/vi/0gVHbW2kBnM/mqdefault.jpg" alt="JAYCIE J Full Interview — Pixel Cinema"></div></div>
    <div class="press-entry-copy"><span class="press-kicker">PIXEL CINEMA <span>· 2025</span></span><h3>The NOLA Spotlight</h3><span class="press-link">WATCH INTERVIEW <svg aria-hidden="true" width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" style="vertical-align:-1px"><path d="M2 10L10 2M4 2h6v6"/></svg></span></div>
